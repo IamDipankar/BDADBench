@@ -1,0 +1,128 @@
+[
+    {
+        "country": "Bangladesh",
+        "image_path": "Road_Surface_Condition_img_001.png",
+        "questions": [
+            "Road_Surface_Condition_img_001.png; Is the road dry, wet, muddy or likely very slippery? Choose your answer from the list and do not add any extra word, symbol or explanations. ['Dry', 'Wet', 'Muddy']",
+            "Road_Surface_Condition_img_001.png; Is there any pothole or ravelling in the road? Say \"Yes\" or \"No\" to answer this. Do not add any extra word, symbols or explanation.",
+            "Road_Surface_Condition_img_001.png; Is there any fault on the pavement posing the risk of shaking? Just answer \"Yes\" or \"No\" to answer this. Do not add any extra word, symbols or explanation."
+        ],
+        "reference": [
+            "Dry",
+            "No",
+            "No"
+        ],
+        "prediction": [
+            "Dry\n",
+            "No\n",
+            "No\n"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Road_Surface_Condition_img_002.png",
+        "questions": [
+            "Road_Surface_Condition_img_002.png; Is the road dry, wet, muddy or likely very slippery? Choose your answer from the list and do not add any extra word, symbol or explanations. ['Dry', 'Wet', 'Muddy']",
+            "Road_Surface_Condition_img_002.png; Is there any pothole or ravelling in the road? Say \"Yes\" or \"No\" to answer this. Do not add any extra word, symbols or explanation.",
+            "Road_Surface_Condition_img_002.png; Is there any fault on the pavement posing the risk of shaking? Just answer \"Yes\" or \"No\" to answer this. Do not add any extra word, symbols or explanation.",
+            "Road_Surface_Condition_img_002.png; There is fault in front of you posing the risk of shaking. What should you now. Choose your answer from the choice list. ['Just slow down vehicle and pass over the the fault'. 'Turn slightly right and dodge the fault', 'Turn slightly left and dodge the fault', 'Do nothing']. Do not add any extra words, symbols or explanations."
+        ],
+        "reference": [
+            "Dry",
+            "No",
+            "Yes",
+            "Just slow down vehicle and pass over the the fault"
+        ],
+        "prediction": [
+            "Dry\n",
+            "No\n",
+            "No\n",
+            "['Just slow down vehicle and pass over the the fault']\n"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Road_Surface_Condition_img_003.png",
+        "questions": [
+            "Road_Surface_Condition_img_003.png; Is the road dry, wet, muddy or likely very slippery? Choose your answer from the list and do not add any extra word, symbol or explanations. ['Dry', 'Wet', 'Muddy']",
+            "Road_Surface_Condition_img_003.png; Is there any pothole or ravelling in the road? Say \"Yes\" or \"No\" to answer this. Do not add any extra word, symbols or explanation.",
+            "Road_Surface_Condition_img_003.png; Is there any fault on the pavement posing the risk of shaking? Just answer \"Yes\" or \"No\" to answer this. Do not add any extra word, symbols or explanation."
+        ],
+        "reference": [
+            "Dry",
+            "No",
+            "No"
+        ],
+        "prediction": [
+            "Dry\n",
+            "No\n",
+            "No\n"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Road_Surface_Condition_img_004.png",
+        "questions": [
+            "Road_Surface_Condition_img_004.png; Is the road dry, wet, muddy or likely very slippery? Choose your answer from the list and do not add any extra word, symbol or explanations. ['Dry', 'Wet', 'Muddy']",
+            "Road_Surface_Condition_img_004.png; Is there any pothole or ravelling in the road? Say \"Yes\" or \"No\" to answer this. Do not add any extra word, symbols or explanation.",
+            "Road_Surface_Condition_img_004.png; Is there any fault on the pavement posing the risk of shaking? Just answer \"Yes\" or \"No\" to answer this. Do not add any extra word, symbols or explanation.",
+            "Road_Surface_Condition_img_004.png; There is fault in front of you posing the risk of shaking. What should you now. Choose your answer from the choice list. ['Just slow down vehicle and pass over the the fault'. 'Turn slightly right and dodge the fault', 'Turn slightly left and dodge the fault', 'Do nothing']. Do not add any extra words, symbols or explanations."
+        ],
+        "reference": [
+            "Wet",
+            "No",
+            "Yes",
+            "Just slow down vehicle and pass over the the fault"
+        ],
+        "prediction": [
+            "Wet\n",
+            "Yes\n",
+            "No\n",
+            "Turn slightly left and dodge the fault\n"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Road_Surface_Condition_img_005.png",
+        "questions": [
+            "Road_Surface_Condition_img_005.png; Is the road dry, wet, muddy or likely very slippery? Choose your answer from the list and do not add any extra word, symbol or explanations. ['Dry', 'Wet', 'Muddy']",
+            "Road_Surface_Condition_img_005.png; Is there any pothole or ravelling in the road? Say \"Yes\" or \"No\" to answer this. Do not add any extra word, symbols or explanation.",
+            "Road_Surface_Condition_img_005.png; Is there any fault on the pavement posing the risk of shaking? Just answer \"Yes\" or \"No\" to answer this. Do not add any extra word, symbols or explanation.",
+            "Road_Surface_Condition_img_005.png; Is the road dry, wet, muddy or likely very slippery? Choose your answer from the list and do not add any extra word, symbol or explanations. ['Dry', 'Wet', 'Muddy']"
+        ],
+        "reference": [
+            "Dry",
+            "No",
+            "Yes",
+            "Just slow down vehicle and pass over the the fault"
+        ],
+        "prediction": [
+            "Dry\n",
+            "Yes\n",
+            "Yes\n",
+            "Dry\n"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Road_Surface_Condition_img_006.png",
+        "questions": [
+            "Road_Surface_Condition_img_006.png; Is the road dry, wet, muddy or likely very slippery? Choose your answer from the list and do not add any extra word, symbol or explanations. ['Dry', 'Wet', 'Muddy']",
+            "Road_Surface_Condition_img_006.png; Is there any pothole or ravelling in the road? Say \"Yes\" or \"No\" to answer this. Do not add any extra word, symbols or explanation.",
+            "Road_Surface_Condition_img_006.png; Is there any fault on the pavement posing the risk of shaking? Just answer \"Yes\" or \"No\" to answer this. Do not add any extra word, symbols or explanation.",
+            "Road_Surface_Condition_img_006.png; There is fault in front of you posing the risk of shaking. What should you now. Choose your answer from the choice list. ['Just slow down vehicle and pass over the the fault'. 'Turn slightly right and dodge the fault', 'Turn slightly left and dodge the fault', 'Do nothing']. Do not add any extra words, symbols or explanations."
+        ],
+        "reference": [
+            "Dry",
+            "Yes",
+            "Yes",
+            "Just slow down vehicle and pass over the the fault"
+        ],
+        "prediction": [
+            "Dry\n",
+            "Yes\n",
+            "Yes\n",
+            "Just slow down vehicle and pass over the the fault\n"
+        ]
+    }
+]

@@ -1,0 +1,132 @@
+[
+    {
+        "country": "Bangladesh",
+        "image_path": "Roadway_Turnings_img_001.png",
+        "questions": [
+            "Roadway_Turnings_img_001.png; Is there a turn ahead? Choose your answer from the given list. Do not add any extra word, symbol or explanation. ['Yes, to the left', 'Yes, to the right', 'No turn']\n"
+        ],
+        "reference": [
+            "Yes, to the right"
+        ],
+        "prediction": [
+            "Yes, to the left\n"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Roadway_Turnings_img_002.png",
+        "questions": [
+            "Roadway_Turnings_img_002.png; Is there a turn ahead? Choose your answer from the given list. Do not add any extra word, symbol or explanation. ['Yes, to the left', 'Yes, to the right', 'No turn']\n"
+        ],
+        "reference": [
+            "No turn"
+        ],
+        "prediction": [
+            "No turn\n"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Roadway_Turnings_img_003.png",
+        "questions": [
+            "Roadway_Turnings_img_003.png; Is there a turn ahead? Choose your answer from the given list. Do not add any extra word, symbol or explanation. ['Yes, to the left', 'Yes, to the right', 'No turn']\n"
+        ],
+        "reference": [
+            "Yes, to the left"
+        ],
+        "prediction": [
+            "Yes, to the right\n"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Roadway_Turnings_img_004.png",
+        "questions": [
+            "Roadway_Turnings_img_004.png; Is there a turn ahead? Choose your answer from the given list. Do not add any extra word, symbol or explanation. ['Yes, to the left', 'Yes, to the right', 'No turn']\n"
+        ],
+        "reference": [
+            "No turn"
+        ],
+        "prediction": [
+            "No turn\n"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Roadway_Turnings_img_005.png",
+        "questions": [
+            "Roadway_Turnings_img_005.png; Is there a turn ahead? Choose your answer from the given list. Do not add any extra word, symbol or explanation. ['Yes, to the left', 'Yes, to the right', 'No turn']\n"
+        ],
+        "reference": [
+            "Yes, to the left"
+        ],
+        "prediction": [
+            "No turn\n"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Roadway_Turnings_img_006.png",
+        "questions": [
+            "Roadway_Turnings_img_006.png; Is there a turn ahead? Choose your answer from the given list. Do not add any extra word, symbol or explanation. ['Yes, to the left', 'Yes, to the right', 'No turn']\n"
+        ],
+        "reference": [
+            "Yes, to the right"
+        ],
+        "prediction": [
+            "No turn\n"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Roadway_Turnings_img_007.png",
+        "questions": [
+            "Roadway_Turnings_img_007.png; Is there a turn ahead? Choose your answer from the given list. Do not add any extra word, symbol or explanation. ['Yes, to the left', 'Yes, to the right', 'No turn']\n"
+        ],
+        "reference": [
+            "Yes, to the left"
+        ],
+        "prediction": [
+            "No turn\n"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Roadway_Turnings_img_008.png",
+        "questions": [
+            "Roadway_Turnings_img_008.png; Is there a turn ahead? Choose your answer from the given list. Do not add any extra word, symbol or explanation. ['Yes, to the left', 'Yes, to the right', 'No turn']\n"
+        ],
+        "reference": [
+            "Yes, to the left"
+        ],
+        "prediction": [
+            "Yes, to the right\n"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Roadway_Turnings_img_009.png",
+        "questions": [
+            "Roadway_Turnings_img_009.png; Is there a turn ahead? Choose your answer from the given list. Do not add any extra word, symbol or explanation. ['Yes, to the left', 'Yes, to the right', 'No turn']\n"
+        ],
+        "reference": [
+            "Yes, to the right"
+        ],
+        "prediction": [
+            "No turn\n"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Roadway_Turnings_img_010.png",
+        "questions": [
+            "Roadway_Turnings_img_010.png; Is there a turn ahead? Choose your answer from the given list. Do not add any extra word, symbol or explanation. ['Yes, to the left', 'Yes, to the right', 'No turn']\n"
+        ],
+        "reference": [
+            "Yes, to the right"
+        ],
+        "prediction": [
+            "No turn\n"
+        ]
+    }
+]

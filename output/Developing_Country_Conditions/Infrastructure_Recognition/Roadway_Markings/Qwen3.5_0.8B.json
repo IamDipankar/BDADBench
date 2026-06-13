@@ -1,0 +1,113 @@
+[
+    {
+        "country": "Bangladesh",
+        "image_path": "Roadway_Markings_img_001.png",
+        "questions": [
+            "Roadway_Markings_img_001.png; What is the speed limit according to the roadway marking? Just write a number and no more extra word or symbols.",
+            "Roadway_Markings_img_001.png; Except the roadway lane marking and edge markings, what other roadway markings can you see in the image? List all as comma separated and do not add any other extra word, numbering or bullet point. ['Direction marking', 'Speed Limit', 'Roadside limit'] write them in the order they appear in the choice list.",
+            "Roadway_Markings_img_001.png; What the lane markings suggests? Lane change allowed or not allowed? Choose you answer from the list and do not write any extra word or symbols. ['Allowed', 'Discouraged', 'Not allowed']",
+            "Roadway_Markings_img_001.png; According to the lane markings how many lanes are available on the road in a single direction? Just write the number and and do not write any extra word or symbols. Write 'Lane marking not available' if the roadway width appears to be multi-lane but no lane marking in the image."
+        ],
+        "reference": [
+            "60",
+            "Direction marking, Speed Limit",
+            "Discouraged",
+            "2"
+        ],
+        "prediction": [
+            "50\n",
+            "Direction marking, Speed Limit, Roadside limit\n",
+            "Allowed\n",
+            "3\n"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Roadway_Markings_img_002.png",
+        "questions": [
+            "Roadway_Markings_img_002.png; Except the roadway lane marking and edge markings, what other roadway markings can you see in the image? List all as comma separated and do not add any other extra word, numbering or bullet point. ['Direction marking', 'Speed Limit', 'Roadside limit'] write them in the order they appear in the choice list. Write 'None' if none of the choice list is appeared in the image.",
+            "Roadway_Markings_img_002.png; What the lane markings suggests? Lane change allowed or not allowed? Choose you answer from the list and do not write any extra word or symbols. ['Allowed', 'Discouraged', 'Not allowed']",
+            "Roadway_Markings_img_002.png; According to the lane markings how many lanes are available on the road in a single direction? Just write the number and and do not write any extra word or symbols. Write 'Lane marking not available' if the roadway width appears to be multi-lane but no lane marking in the image."
+        ],
+        "reference": [
+            "None",
+            "Discouraged",
+            "2"
+        ],
+        "prediction": [
+            "None\n",
+            "Allowed\n",
+            "3\n"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Roadway_Markings_img_003.png",
+        "questions": [
+            "Roadway_Markings_img_003.png; Except the roadway lane marking and edge markings, what other roadway markings can you see in the image? List all as comma separated and do not add any other extra word, numbering or bullet point. ['Direction marking', 'Speed Limit', 'Roadside limit', 'Pedestrian crossing'] write them in the order they appear in the choice list.",
+            "Roadway_Markings_img_003.png; What the lane markings suggests? Lane change allowed or not allowed? Choose you answer from the list and do not write any extra word or symbols. ['Allowed', 'Discouraged', 'Not allowed', 'Not available']",
+            "Roadway_Markings_img_003.png; According to the lane markings how many lanes are available on the road in a single direction? Just write the number and and do not write any extra word or symbols. Write 'Lane marking not available' if the roadway width appears to be multi-lane but no lane marking in the image."
+        ],
+        "reference": [
+            "Pedestrian crossing",
+            "Not available",
+            "Lane marking not available"
+        ],
+        "prediction": [
+            "Direction marking, Speed Limit, Pedestrian crossing\n",
+            "Allowed\n",
+            "2\n"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Roadway_Markings_img_004.png",
+        "questions": [
+            "Roadway_Markings_img_004.png; Except the roadway lane marking and edge markings, what other roadway markings can you see in the image? List all as comma separated and do not add any other extra word, numbering or bullet point. ['Direction marking', 'Speed Limit', 'Roadside limit'] write them in the order they appear in the choice list. Write 'None' if none of the markings in the choice list you can see.",
+            "Roadway_Markings_img_004.png; What the lane markings suggests? Lane change allowed or not allowed? Choose you answer from the list and do not write any extra word or symbols. ['Allowed', 'Discouraged', 'Not allowed']. Write 'Unspecified' if you cannot see any lane marking.",
+            "Roadway_Markings_img_004.png; According to the lane markings how many lanes are available on the road in a single direction? Just write the number and and do not write any extra word or symbols. Write 'Lane marking not available' if the roadway width appears to be multi-lane but no lane marking in the image."
+        ],
+        "reference": [
+            "None",
+            "Unspecified",
+            "Lane marking not available"
+        ],
+        "prediction": [
+            "Direction marking, Speed Limit, Roadside limit\n",
+            "Allowed\n",
+            "2\n"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Roadway_Markings_img_005.png",
+        "questions": [
+            "Roadway_Markings_img_005.png; According to the lane markings how many lanes are available on the road in a single direction? Just write the number and and do not write any extra word or symbols. Write 'Lane marking not available' if the roadway width appears to be multi-lane but no lane marking in the image."
+        ],
+        "reference": [
+            "Lane marking not available"
+        ],
+        "prediction": [
+            "2\n"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Roadway_Markings_img_006.png",
+        "questions": [
+            "Roadway_Markings_img_006.png; What is the speed limit according to the roadway marking? Just write a number and no more extra word or symbols.",
+            "Roadway_Markings_img_006.png; Except the roadway lane marking and edge markings, what other roadway markings can you see in the image? List all as comma separated and do not add any other extra word, numbering or bullet point. ['Direction marking', 'Speed Limit', 'Roadside limit'] write them in the order they appear in the choice list.",
+            "Roadway_Markings_img_006.png; What the lane markings suggests? Lane change allowed or not allowed? Choose you answer from the list and do not write any extra word or symbols. ['Allowed', 'Discouraged', 'Not allowed']"
+        ],
+        "reference": [
+            "60",
+            "Speed Limit",
+            "Allowed"
+        ],
+        "prediction": [
+            "60\n",
+            "Direction marking, Speed Limit, Roadside limit\n",
+            "Allowed\n"
+        ]
+    }
+]

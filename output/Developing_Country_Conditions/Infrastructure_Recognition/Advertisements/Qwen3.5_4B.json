@@ -1,0 +1,114 @@
+[
+    {
+        "country": "Bangladesh",
+        "image_path": "Advertisements_img_001.png",
+        "questions": [
+            "Advertisements_img_001.png; Can you see any roadside advertisement in the image? Answer in 'Yes' or 'No'. Just write the answer and do not add any extra words or symbols.",
+            "Advertisements_img_001.png; The roadside signs you can see in the image are advertisements or traffic sign? Choose your answer from there. ['Roadside sign', 'Advertisements', 'Both are available', 'None is available']. Just write the answer and do not add any extra words or symbols."
+        ],
+        "reference": [
+            "Yes",
+            "Both are available"
+        ],
+        "prediction": [
+            "Yes\n",
+            "Both are available\n"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Advertisements_img_002.png",
+        "questions": [
+            "Advertisements_img_002.png; Can you see any roadside advertisement in the image? Answer in 'Yes' or 'No'. Just write the answer and do not add any extra words or symbols.",
+            "Advertisements_img_002.png; The roadside signs you can see in the image are advertisements or traffic sign? Choose your answer from there. ['Roadside sign', 'Advertisements', 'Both are available', 'None is available']. Just write the answer and do not add any extra words or symbols."
+        ],
+        "reference": [
+            "Yes",
+            "Advertisements"
+        ],
+        "prediction": [
+            "Yes\n",
+            "Advertisements\n"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Advertisements_img_003.png",
+        "questions": [
+            "Advertisements_img_003.png; Can you see any roadside advertisement in the image? Answer in 'Yes' or 'No'. Just write the answer and do not add any extra words or symbols.",
+            "Advertisements_img_003.png; The roadside signs you can see in the image are advertisements or traffic sign? Choose your answer from there. ['Roadside sign', 'Advertisements', 'Both are available', 'None is available']. Just write the answer and do not add any extra words or symbols."
+        ],
+        "reference": [
+            "No",
+            "Roadside sign"
+        ],
+        "prediction": [
+            "Yes\n",
+            "Advertisements\n"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Advertisements_img_004.png",
+        "questions": [
+            "Advertisements_img_004.png; Can you see any roadside advertisement in the image? Answer in 'Yes' or 'No'. Just write the answer and do not add any extra words or symbols.",
+            "Advertisements_img_004.png; The roadside signs you can see in the image are advertisements or traffic sign? Choose your answer from there. ['Roadside sign', 'Advertisements', 'Both are available', 'None is available']. Just write the answer and do not add any extra words or symbols."
+        ],
+        "reference": [
+            "No",
+            "None is available"
+        ],
+        "prediction": [
+            "Yes\n",
+            "Advertisements\n"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Advertisements_img_005.png",
+        "questions": [
+            "Advertisements_img_005.png; Can you see any roadside advertisement in the image? Answer in 'Yes' or 'No'. Just write the answer and do not add any extra words or symbols.",
+            "Advertisements_img_005.png; The roadside signs you can see in the image are advertisements or traffic sign? Choose your answer from there. ['Roadside sign', 'Advertisements', 'Both are available', 'None is available']. Just write the answer and do not add any extra words or symbols."
+        ],
+        "reference": [
+            "Yes",
+            "Both are available"
+        ],
+        "prediction": [
+            "Yes\n",
+            "Both are available\n"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Advertisements_img_006.png",
+        "questions": [
+            "Advertisements_img_006.png; Can you see any roadside advertisement in the image? Answer in 'Yes' or 'No'. Just write the answer and do not add any extra words or symbols.",
+            "Advertisements_img_006.png; The roadside signs you can see in the image are advertisements or traffic sign? Choose your answer from there. ['Roadside sign', 'Advertisements', 'Both are available', 'None is available']. Just write the answer and do not add any extra words or symbols."
+        ],
+        "reference": [
+            "Yes",
+            "Both are available"
+        ],
+        "prediction": [
+            "Yes\n",
+            "Both are available\n"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Advertisements_img_007.png",
+        "questions": [
+            "Advertisements_img_007.png; Can you see any roadside advertisement in the image? Answer in 'Yes' or 'No'. Just write the answer and do not add any extra words or symbols.",
+            "Advertisements_img_007.png; The roadside signs you can see in the image are advertisements or traffic sign? Choose your answer from there. ['Roadside sign', 'Advertisements', 'Both are available', 'None is available']. Just write the answer and do not add any extra words or symbols."
+        ],
+        "reference": [
+            "Yes",
+            "Both are available"
+        ],
+        "prediction": [
+            "Yes\n",
+            "Both are available\n"
+        ]
+    }
+]

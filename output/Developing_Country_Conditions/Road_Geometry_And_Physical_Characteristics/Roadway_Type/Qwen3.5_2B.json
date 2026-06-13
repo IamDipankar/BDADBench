@@ -1,0 +1,93 @@
+[
+    {
+        "country": "Bangladesh",
+        "image_path": "Roadway_Type_img_001.png",
+        "questions": [
+            "Roadway_Type_img_001.png; What is the roadway type? Choose from the given choice list and do not add any other words, symbols and explanations. ['Highway', 'Smaller width 2-lane road', 'Narrow road']"
+        ],
+        "reference": [
+            "Highway"
+        ],
+        "prediction": [
+            "Highway\n"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Roadway_Type_img_002.png",
+        "questions": [
+            "Roadway_Type_img_002.png; What is the roadway type? Choose from the given choice list and do not add any other words, symbols and explanations. ['Highway', 'Smaller width 2-lane road', 'Narrow road']"
+        ],
+        "reference": [
+            "Narrow road"
+        ],
+        "prediction": [
+            "Narrow road\n"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Roadway_Type_img_003.png",
+        "questions": [
+            "Roadway_Type_img_003.png; What is the roadway type? Choose from the given choice list and do not add any other words, symbols and explanations. ['Highway', 'Smaller width 2-lane road', 'Narrow road']"
+        ],
+        "reference": [
+            "Smaller width 2-lane road"
+        ],
+        "prediction": [
+            "Smaller width 2-lane road\n"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Roadway_Type_img_004.png",
+        "questions": [
+            "Roadway_Type_img_004.png; What is the roadway type? Choose from the given choice list and do not add any other words, symbols and explanations. ['Highway', 'Smaller width 2-lane road', 'Narrow road']"
+        ],
+        "reference": [
+            "Narrow road"
+        ],
+        "prediction": [
+            "Narrow road\n"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Roadway_Type_img_005.png",
+        "questions": [
+            "Roadway_Type_img_005.png; What is the roadway type? Choose from the given choice list and do not add any other words, symbols and explanations. ['Highway', 'Smaller width 2-lane road', 'Narrow road']"
+        ],
+        "reference": [
+            "Narrow road"
+        ],
+        "prediction": [
+            "Narrow road\n"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Roadway_Type_img_006.png",
+        "questions": [
+            "Roadway_Type_img_006.png; What is the roadway type? Choose from the given choice list and do not add any other words, symbols and explanations. ['Highway', 'Smaller width 2-lane road', 'Narrow road']"
+        ],
+        "reference": [
+            "Narrow road"
+        ],
+        "prediction": [
+            "Narrow road\n"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Roadway_Type_img_007.png",
+        "questions": [
+            "Roadway_Type_img_007.png; What is the roadway type? Choose from the given choice list and do not add any other words, symbols and explanations. ['Highway', 'Smaller width 2-lane road', 'Narrow road']"
+        ],
+        "reference": [
+            "Narrow road"
+        ],
+        "prediction": [
+            "Narrow road\n"
+        ]
+    }
+]

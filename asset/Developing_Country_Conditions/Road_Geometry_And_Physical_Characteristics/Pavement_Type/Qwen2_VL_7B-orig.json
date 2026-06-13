@@ -1,0 +1,106 @@
+[
+    {
+        "image_path": "Pavement_Type_img_001.png",
+        "country": "Bangladesh",
+        "questions": [
+            "Pavement_Type_img_001.png; "
+        ],
+        "reference": [
+            ""
+        ],
+        "prediction": [
+            "The image is indeed from Bangladesh. The road sign with the number \"60\" indicates a speed limit of 60 kilometers per hour. The buildings and the overall urban landscape are characteristic of cities in Bangladesh."
+        ]
+    },
+    {
+        "image_path": "Pavement_Type_img_002.png",
+        "country": "Bangladesh",
+        "questions": [
+            "Pavement_Type_img_002.png; "
+        ],
+        "reference": [
+            ""
+        ],
+        "prediction": [
+            "The image is indeed from Bangladesh. The presence of the \"ANWAR CEMENT\" billboard and the style of the buildings and vehicles are characteristic of the country."
+        ]
+    },
+    {
+        "image_path": "Pavement_Type_img_003.png",
+        "country": "Bangladesh",
+        "questions": [
+            "Pavement_Type_img_003.png; "
+        ],
+        "reference": [
+            ""
+        ],
+        "prediction": [
+            "The image appears to be taken from the perspective of a motorcycle rider on a rural road in Bangladesh. The road is lined with greenery and there are power lines running alongside it. The motorcycle's dashboard is visible, and the rider is wearing a helmet. The scene suggests a peaceful ride through a countryside area."
+        ]
+    },
+    {
+        "image_path": "Pavement_Type_img_004.png",
+        "country": "Bangladesh",
+        "questions": [
+            "Pavement_Type_img_004.png; "
+        ],
+        "reference": [
+            ""
+        ],
+        "prediction": [
+            "The image appears to be taken from a motorcycle, showing a rural road with a bridge and a clear sky. The surroundings suggest a rural area, possibly in Bangladesh, given the style of the bridge and the landscape. The road looks well-maintained, and the presence of power lines indicates modern infrastructure. The overall scene is peaceful and typical of a countryside setting."
+        ]
+    },
+    {
+        "image_path": "Pavement_Type_img_005.png",
+        "country": "Bangladesh",
+        "questions": [
+            "Pavement_Type_img_005.png; "
+        ],
+        "reference": [
+            ""
+        ],
+        "prediction": [
+            "The image is indeed from Bangladesh. The landscape features typical of the country, including the flat terrain, water bodies, and green fields. The road and the surrounding environment are characteristic of rural Bangladesh."
+        ]
+    },
+    {
+        "image_path": "Pavement_Type_img_006.png",
+        "country": "Bangladesh",
+        "questions": [
+            "Pavement_Type_img_006.png; "
+        ],
+        "reference": [
+            ""
+        ],
+        "prediction": [
+            "The image appears to be from Bangladesh. The rural setting, the style of the fence, and the landscape are characteristic of the countryside in Bangladesh. The presence of a cow and the type of vegetation also suggest a rural environment typical of the region."
+        ]
+    },
+    {
+        "image_path": "Pavement_Type_img_007.png",
+        "country": "Bangladesh",
+        "questions": [
+            "Pavement_Type_img_007.png; "
+        ],
+        "reference": [
+            ""
+        ],
+        "prediction": [
+            "The image appears to be taken in a rural area in Bangladesh. The dirt road, the style of the houses, and the surrounding vegetation are characteristic of rural Bangladesh. The presence of a motorbike with a digital display also suggests a modern mode of transportation commonly used in the region."
+        ]
+    },
+    {
+        "image_path": "Pavement_Type_img_008.png",
+        "country": "Bangladesh",
+        "questions": [
+            "Pavement_Type_img_008.png; "
+        ],
+        "reference": [
+            ""
+        ],
+        "prediction": [
+            "The image appears to be taken in Bangladesh. The landscape, the type of vehicle, and the surroundings are consistent with the country's rural areas. The presence of an excavator and the dirt road also suggest that this could be a construction or development site."
+        ]
+    }
+]

@@ -1,0 +1,106 @@
+[
+    {
+        "country": "Bangladesh",
+        "image_path": "Pavement_Type_img_001.png",
+        "questions": [
+            "Pavement_Type_img_001.png; What is the pavement type of the road? Choose your answer from the list. Do not add any extra words, symbols or explanations. ['Bituminous', 'Brick Soling', 'Concrete', 'Earthen', 'Gravel']"
+        ],
+        "reference": [
+            "Bituminous"
+        ],
+        "prediction": [
+            "Concrete\n"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Pavement_Type_img_002.png",
+        "questions": [
+            "Pavement_Type_img_002.png; What is the pavement type of the road? Choose your answer from the list. Do not add any extra words, symbols or explanations. ['Bituminous', 'Brick Soling', 'Concrete', 'Earthen', 'Gravel']"
+        ],
+        "reference": [
+            "Bituminous"
+        ],
+        "prediction": [
+            "Concrete\n"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Pavement_Type_img_003.png",
+        "questions": [
+            "Pavement_Type_img_003.png; What is the pavement type of the road? Choose your answer from the list. Do not add any extra words, symbols or explanations. ['Bituminous', 'Brick Soling', 'Concrete', 'Earthen', 'Gravel']"
+        ],
+        "reference": [
+            "Bituminous"
+        ],
+        "prediction": [
+            "Gravel\n"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Pavement_Type_img_004.png",
+        "questions": [
+            "Pavement_Type_img_004.png; What is the pavement type of the road? Choose your answer from the list. Do not add any extra words, symbols or explanations. ['Bituminous', 'Brick Soling', 'Concrete', 'Earthen', 'Gravel']"
+        ],
+        "reference": [
+            "Concrete"
+        ],
+        "prediction": [
+            "Gravel\n"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Pavement_Type_img_005.png",
+        "questions": [
+            "Pavement_Type_img_005.png; What is the pavement type of the road? Choose your answer from the list. Do not add any extra words, symbols or explanations. ['Bituminous', 'Brick Soling', 'Concrete', 'Earthen', 'Gravel']"
+        ],
+        "reference": [
+            "Bituminous"
+        ],
+        "prediction": [
+            "Bituminous\n"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Pavement_Type_img_006.png",
+        "questions": [
+            "Pavement_Type_img_006.png; What is the pavement type of the road? Choose your answer from the list. Do not add any extra words, symbols or explanations. ['Bituminous', 'Brick Soling', 'Concrete', 'Earthen', 'Gravel']"
+        ],
+        "reference": [
+            "Bituminous"
+        ],
+        "prediction": [
+            "Earthen\n"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Pavement_Type_img_007.png",
+        "questions": [
+            "Pavement_Type_img_007.png; What is the pavement type of the road? Choose your answer from the list. Do not add any extra words, symbols or explanations. ['Bituminous', 'Brick Soling', 'Concrete', 'Earthen', 'Gravel']"
+        ],
+        "reference": [
+            "Earthen"
+        ],
+        "prediction": [
+            "Earthen\n"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Pavement_Type_img_008.png",
+        "questions": [
+            "Pavement_Type_img_008.png; What is the pavement type of the road? Choose your answer from the list. Do not add any extra words, symbols or explanations. ['Bituminous', 'Brick Soling', 'Concrete', 'Earthen', 'Gravel']"
+        ],
+        "reference": [
+            "Earthen"
+        ],
+        "prediction": [
+            "Earthen\n"
+        ]
+    }
+]

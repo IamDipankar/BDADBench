@@ -1,0 +1,98 @@
+[
+    {
+        "country": "Bangladesh",
+        "image_path": "Railings_img_001.png",
+        "questions": [
+            "Railings_img_001.png; Is there railing at the side of the road? Just answer in 'Yes' or 'No' and do not add any addition words or symbols or explanations.",
+            "Railings_img_001.png; Is there any median barrier in the road. Just answer in 'Yes' or 'No' and do not add any addition words or symbols or explanations."
+        ],
+        "reference": [
+            "Yes",
+            "Yes"
+        ],
+        "prediction": [
+            "Yes",
+            "Yes"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Railings_img_002.png",
+        "questions": [
+            "Railings_img_002.png; Is there railing at the side of the road? Just answer in 'Yes' or 'No' and do not add any addition words or symbols or explanations.",
+            "Railings_img_002.png; Is there any median barrier in the road. Just answer in 'Yes' or 'No' and do not add any addition words or symbols or explanations."
+        ],
+        "reference": [
+            "Yes",
+            "Yes"
+        ],
+        "prediction": [
+            "Yes",
+            "Yes"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Railings_img_003.png",
+        "questions": [
+            "Railings_img_003.png; Is there railing at the side of the road? Just answer in 'Yes' or 'No' and do not add any addition words or symbols or explanations.",
+            "Railings_img_003.png; Is there any median barrier in the road. Just answer in 'Yes' or 'No' and do not add any addition words or symbols or explanations."
+        ],
+        "reference": [
+            "Yes",
+            "No"
+        ],
+        "prediction": [
+            "Yes",
+            "Yes"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Railings_img_004.png",
+        "questions": [
+            "Railings_img_004.png; Is there railing at the side of the road? Just answer in 'Yes' or 'No' and do not add any addition words or symbols or explanations.",
+            "Railings_img_004.png; Is there any median barrier in the road. Just answer in 'Yes' or 'No' and do not add any addition words or symbols or explanations."
+        ],
+        "reference": [
+            "No",
+            "No"
+        ],
+        "prediction": [
+            "No",
+            "No"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Railings_img_005.png",
+        "questions": [
+            "Railings_img_005.png; Is there railing at the side of the road? Just answer in 'Yes' or 'No' and do not add any addition words or symbols or explanations.",
+            "Railings_img_005.png; Is there any median barrier in the road. Just answer in 'Yes' or 'No' and do not add any addition words or symbols or explanations."
+        ],
+        "reference": [
+            "Yes",
+            "No"
+        ],
+        "prediction": [
+            "Yes",
+            "No"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Railings_img_006.png",
+        "questions": [
+            "Railings_img_006.png; Is there railing at the side of the road? Just answer in 'Yes' or 'No' and do not add any addition words or symbols or explanations.",
+            "Railings_img_006.png; Is there any median barrier in the road. Just answer in 'Yes' or 'No' and do not add any addition words or symbols or explanations."
+        ],
+        "reference": [
+            "No",
+            "No"
+        ],
+        "prediction": [
+            "No",
+            "No"
+        ]
+    }
+]

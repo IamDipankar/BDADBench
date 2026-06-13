@@ -1,0 +1,87 @@
+[
+    {
+        "sequence": "Intention_Of_Surrounding_Vehicles_Seq_01",
+        "image_path": [
+            "Seq_01_frame_001.png",
+            "Seq_01_frame_002.png",
+            "Seq_01_frame_003.png",
+            "Seq_01_frame_004.png",
+            "Seq_01_frame_005.png",
+            "Seq_01_frame_006.png",
+            "seq_01_frame_007.png"
+        ],
+        "questions": [
+            "[image_path]; From the given autonomous driving image sequence, find out the intention of the bike driver shown inside the bounding box. Choose your answer from the list and do not add any extra explanation. ['The bike driver is trying to go to the lane 1', 'The bike driver is trying to go to the lane 2', 'The bike driver is trying to stay in the current lane']"
+        ],
+        "reference": [
+            "The bike driver is trying to go to the lane 1"
+        ],
+        "country": "Bangladesh",
+        "prediction": [
+            "The bike driver is trying to stay in the current lane"
+        ]
+    },
+    {
+        "sequence": "Intention_Of_Surrounding_Vehicles_Seq_02",
+        "image_path": [
+            "Seq_02_frame_001.png",
+            "Seq_02_frame_002.png",
+            "Seq_02_frame_003.png",
+            "Seq_02_frame_004.png",
+            "Seq_02_frame_005.png",
+            "Seq_02_frame_006.png"
+        ],
+        "questions": [
+            "[image_path]; From the given autonomous driving image sequence, find out the intention of the car driver shown inside the bounding box. Choose your answer from the list and do not add any extra explanation. ['The car driver is trying to go to the lane 1', 'The car driver is trying to go to the lane 2', 'The car driver is trying to stay in the current lane']"
+        ],
+        "reference": [
+            "The car driver is trying to go to the lane 2"
+        ],
+        "country": "Bangladesh",
+        "prediction": [
+            "The car driver is trying to stay in the current lane"
+        ]
+    },
+    {
+        "sequence": "Intention_Of_Surrounding_Vehicles_Seq_03",
+        "image_path": [
+            "Seq_03_frame_001.png",
+            "Seq_03_frame_002.png",
+            "Seq_03_frame_003.png",
+            "Seq_03_frame_004.png",
+            "Seq_03_frame_005.png",
+            "Seq_03_frame_006.png"
+        ],
+        "questions": [
+            "[image_path]; From the given autonomous driving image sequence, find out the intention of the car driver shown inside the bounding box. Choose your answer from the list and do not add any extra explanation. ['The car driver is trying to go to the lane 1', 'The car driver is trying to go to the lane 2', 'The car driver is trying to stay in the current lane']"
+        ],
+        "reference": [
+            "The car driver is trying to stay in the current lane"
+        ],
+        "country": "Bangladesh",
+        "prediction": [
+            "The car driver is trying to stay in the current lane"
+        ]
+    },
+    {
+        "sequence": "Intention_Of_Surrounding_Vehicles_Seq_04",
+        "image_path": [
+            "Seq_04_frame_001.png",
+            "Seq_04_frame_002.png",
+            "Seq_04_frame_003.png",
+            "Seq_04_frame_004.png",
+            "Seq_04_frame_005.png",
+            "Seq_04_frame_006.png"
+        ],
+        "questions": [
+            "[image_path]; From the given autonomous driving image sequence, find out the intention of the bus shown inside the bounding box. Choose your answer from the list and do not add any extra explanation. ['Trying to stay on the current road', 'Trying to go to the left road', 'Trying to go to the right road']"
+        ],
+        "reference": [
+            "Trying to go to the left road"
+        ],
+        "country": "Bangladesh",
+        "prediction": [
+            "Trying to stay on the current road"
+        ]
+    }
+]

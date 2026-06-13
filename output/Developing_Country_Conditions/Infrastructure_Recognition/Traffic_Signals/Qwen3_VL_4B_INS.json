@@ -1,0 +1,79 @@
+[
+    {
+        "country": "Bangladesh",
+        "image_path": "Traffic_Signals_img_001.png",
+        "questions": [
+            "Traffic_Signals_img_001.png; Can you see any traffic signal light in the image? Just answer in 'Yes' or 'No' and do not add any addition words or symbols or explanations.",
+            "Traffic_Signals_img_001.png; What the traffic signal light just in front of you indicates. Choose you answer from the list and do not add any extra word, symbol or explanation. ['Go', 'Stop', 'No traffic signal light here']."
+        ],
+        "reference": [
+            "No",
+            "No traffic signal light here"
+        ],
+        "prediction": [
+            "No",
+            "No traffic signal light here"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Traffic_Signals_img_002.png",
+        "questions": [
+            "Traffic_Signals_img_002.png; Can you see any traffic signal light in the image? Just answer in 'Yes' or 'No' and do not add any addition words or symbols or explanations.",
+            "Traffic_Signals_img_002.png; What the traffic signal light just in front of you indicates. Choose you answer from the list and do not add any extra word, symbol or explanation. ['Go', 'Stop', 'No traffic signal light here']."
+        ],
+        "reference": [
+            "Yes",
+            "Go"
+        ],
+        "prediction": [
+            "No",
+            "Go"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Traffic_Signals_img_003.png",
+        "questions": [
+            "Traffic_Signals_img_003.png; Can you see any traffic signal light in the image? Just answer in 'Yes' or 'No' and do not add any addition words or symbols or explanations.",
+            "Traffic_Signals_img_003.png; What the traffic signal light just in front of you indicates. Choose you answer from the list and do not add any extra word, symbol or explanation. ['Go', 'Stop', 'No traffic signal light here']."
+        ],
+        "reference": [
+            "Yes",
+            "Go"
+        ],
+        "prediction": [
+            "Yes",
+            "Go"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Traffic_Signals_img_004.png",
+        "questions": [
+            "Traffic_Signals_img_004.png; Can you see any traffic signal light in the image? Just answer in 'Yes' or 'No' and do not add any addition words or symbols or explanations."
+        ],
+        "reference": [
+            "No"
+        ],
+        "prediction": [
+            "No"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Traffic_Signals_img_005.png",
+        "questions": [
+            "Traffic_Signals_img_005.png; Can you see any traffic signal light in the image? Just answer in 'Yes' or 'No' and do not add any addition words or symbols or explanations.",
+            "Traffic_Signals_img_005.png; What the traffic signal light just in front of you indicates. Choose you answer from the list and do not add any extra word, symbol or explanation. ['Go', 'Stop', 'No traffic signal light here']."
+        ],
+        "reference": [
+            "No",
+            ""
+        ],
+        "prediction": [
+            "No",
+            "No traffic signal light here"
+        ]
+    }
+]

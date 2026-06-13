@@ -1,0 +1,2482 @@
+[
+    {
+        "image_path": "CODA2022_0045_daytime_clear.png",
+        "time": "daytime",
+        "weather": "clear",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_0045_daytime_clear.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Nighttime', 'Daytime']. Note that no explantion is needed.",
+            "CODA2022_0045_daytime_clear.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['overcast', 'clear', 'rainy', 'cloudy', 'snowy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Daytime",
+            "clear"
+        ],
+        "id": "1_0_1_0",
+        "prediction": [
+            "Daytime\n",
+            "clear\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_0083_daytime_overcast.png",
+        "time": "daytime",
+        "weather": "overcast",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_0083_daytime_overcast.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Nighttime', 'Daytime']. Note that no explantion is needed.",
+            "CODA2022_0083_daytime_overcast.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['snowy', 'cloudy', 'overcast', 'clear', 'rainy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Daytime",
+            "overcast"
+        ],
+        "id": "1_0_1_1",
+        "prediction": [
+            "Daytime\n",
+            "overcast\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_0093_daytime_clear.png",
+        "time": "daytime",
+        "weather": "clear",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_0093_daytime_clear.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Nighttime', 'Daytime']. Note that no explantion is needed.",
+            "CODA2022_0093_daytime_clear.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['rainy', 'cloudy', 'clear', 'snowy', 'overcast']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Daytime",
+            "clear"
+        ],
+        "id": "1_0_1_2",
+        "prediction": [
+            "Daytime\n",
+            "clear\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_0144_daytime_overcast.png",
+        "time": "daytime",
+        "weather": "overcast",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_0144_daytime_overcast.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Nighttime', 'Daytime']. Note that no explantion is needed.",
+            "CODA2022_0144_daytime_overcast.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['overcast', 'clear', 'rainy', 'cloudy', 'snowy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Daytime",
+            "overcast"
+        ],
+        "id": "1_0_1_3",
+        "prediction": [
+            "Daytime\n",
+            "Based on the visual features in the image, the weather condition is **overcast**.\n\n**Reasoning:**\n*   **Sky Visibility:** The sky is visible through the overhang of the bridge and the road, but it is not a clear blue sky. It appears as a uniform, grayish-white expanse, indicating diffuse, diffused light.\n*   **Lighting:** The lighting is flat and lacks the harsh shadows or bright highlights typical of a sunny day. The sky is uniformly gray, which is characteristic of an overcast day.\n*   **Atmosphere:** The overall scene has a slightly hazy or misty quality, further supporting the idea of an overcast sky.\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_0149_night_overcast.png",
+        "time": "nighttime",
+        "weather": "overcast",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_0149_night_overcast.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "CODA2022_0149_night_overcast.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['clear', 'rainy', 'snowy', 'overcast', 'cloudy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "overcast"
+        ],
+        "id": "1_0_1_4",
+        "prediction": [
+            "Nighttime\n",
+            "Based on the visual features in the image, the weather condition is **clear**.\n\nThe sky is dark, indicating it is nighttime. The road surface is wet, which is consistent with a clear night sky but also suggests light rain or mist. The visibility is good, and there are no signs of snow or heavy precipitation.\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_0174_night_rainy.png",
+        "time": "nighttime",
+        "weather": "rainy",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_0174_night_rainy.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Nighttime', 'Daytime']. Note that no explantion is needed.",
+            "CODA2022_0174_night_rainy.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['snowy', 'clear', 'rainy', 'overcast', 'cloudy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "rainy"
+        ],
+        "id": "1_0_1_5",
+        "prediction": [
+            "Nighttime\n",
+            "Based on the visual features in the image, the weather condition is **clear**.\n\nThe sky is dark, but the streetlights are on, and the road surface is dry and reflective, indicating no precipitation. There are no signs of snow, heavy rain, or clouds obscuring the view.\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_0219_daytime_clear.png",
+        "time": "daytime",
+        "weather": "clear",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_0219_daytime_clear.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "CODA2022_0219_daytime_clear.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['cloudy', 'rainy', 'snowy', 'clear', 'overcast']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Daytime",
+            "clear"
+        ],
+        "id": "1_0_1_6",
+        "prediction": [
+            "Daytime\n",
+            "clear\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_0227_night_clear.png",
+        "time": "nighttime",
+        "weather": "clear",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_0227_night_clear.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Nighttime', 'Daytime']. Note that no explantion is needed.",
+            "CODA2022_0227_night_clear.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['cloudy', 'overcast', 'snowy', 'clear', 'rainy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "clear"
+        ],
+        "id": "1_0_1_7",
+        "prediction": [
+            "Daytime\n",
+            "clear\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_0290_daytime_rainy.png",
+        "time": "daytime",
+        "weather": "rainy",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_0290_daytime_rainy.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Nighttime', 'Daytime']. Note that no explantion is needed.",
+            "CODA2022_0290_daytime_rainy.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['rainy', 'snowy', 'clear', 'cloudy', 'overcast']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Daytime",
+            "rainy"
+        ],
+        "id": "1_0_1_8",
+        "prediction": [
+            "Daytime\n",
+            "rainy\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_0364_dawn&dusk_rainy.png",
+        "time": "dawn&dusk",
+        "weather": "rainy",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_0364_dawn&dusk_rainy.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "CODA2022_0364_dawn&dusk_rainy.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['clear', 'rainy', 'snowy', 'cloudy', 'overcast']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "rainy"
+        ],
+        "id": "1_0_1_9",
+        "prediction": [
+            "Daytime\n",
+            "overcast\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_0374_night_clear.png",
+        "time": "nighttime",
+        "weather": "clear",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_0374_night_clear.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "CODA2022_0374_night_clear.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['rainy', 'overcast', 'cloudy', 'snowy', 'clear']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "clear"
+        ],
+        "id": "1_0_1_10",
+        "prediction": [
+            "Nighttime\n",
+            "clear\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_0378_dawn&dusk_clear.png",
+        "time": "dawn&dusk",
+        "weather": "clear",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_0378_dawn&dusk_clear.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Nighttime', 'Daytime']. Note that no explantion is needed.",
+            "CODA2022_0378_dawn&dusk_clear.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['overcast', 'cloudy', 'snowy', 'clear', 'rainy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "clear"
+        ],
+        "id": "1_0_1_11",
+        "prediction": [
+            "Nighttime\n",
+            "clear\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_0392_night_overcast.png",
+        "time": "nighttime",
+        "weather": "overcast",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_0392_night_overcast.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Nighttime', 'Daytime']. Note that no explantion is needed.",
+            "CODA2022_0392_night_overcast.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['snowy', 'overcast', 'cloudy', 'clear', 'rainy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "overcast"
+        ],
+        "id": "1_0_1_12",
+        "prediction": [
+            "Nighttime\n",
+            "rainy\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_0393_night_snowy.png",
+        "time": "nighttime",
+        "weather": "snowy",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_0393_night_snowy.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "CODA2022_0393_night_snowy.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['overcast', 'clear', 'snowy', 'rainy', 'cloudy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "snowy"
+        ],
+        "id": "1_0_1_13",
+        "prediction": [
+            "Nighttime\n",
+            "Based on the visual features in the image, the weather condition is **overcast**.\n\n**Reasoning:**\nThe image is taken at night, and the sky is completely dark. The visibility is poor due to the darkness and the presence of a bright streetlight causing significant lens flare. Additionally, the road surface appears wet, which is a common condition in rainy weather. While the sky is dark, it is not uniformly white or gray, suggesting it is not a full overcast sky, but rather a dark, possibly cloudy or rainy night. The combination of wet pavement and dark sky points towards rainy conditions.\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_0394_dawn&dusk_rainy.png",
+        "time": "dawn&dusk",
+        "weather": "rainy",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_0394_dawn&dusk_rainy.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Nighttime', 'Daytime']. Note that no explantion is needed.",
+            "CODA2022_0394_dawn&dusk_rainy.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['rainy', 'clear', 'overcast', 'snowy', 'cloudy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "rainy"
+        ],
+        "id": "1_0_1_14",
+        "prediction": [
+            "Nighttime\n",
+            "rainy\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_0397_daytime_overcast.png",
+        "time": "daytime",
+        "weather": "overcast",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_0397_daytime_overcast.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Nighttime', 'Daytime']. Note that no explantion is needed.",
+            "CODA2022_0397_daytime_overcast.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['cloudy', 'snowy', 'rainy', 'clear', 'overcast']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Daytime",
+            "overcast"
+        ],
+        "id": "1_0_1_15",
+        "prediction": [
+            "Daytime\n",
+            "overcast\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_0420_daytime_snowy.png",
+        "time": "daytime",
+        "weather": "snowy",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_0420_daytime_snowy.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Nighttime', 'Daytime']. Note that no explantion is needed.",
+            "CODA2022_0420_daytime_snowy.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['snowy', 'rainy', 'overcast', 'clear', 'cloudy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Daytime",
+            "snowy"
+        ],
+        "id": "1_0_1_16",
+        "prediction": [
+            "Daytime\n",
+            "overcast\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_0430_daytime_overcast.png",
+        "time": "daytime",
+        "weather": "overcast",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_0430_daytime_overcast.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "CODA2022_0430_daytime_overcast.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['clear', 'cloudy', 'rainy', 'snowy', 'overcast']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Daytime",
+            "overcast"
+        ],
+        "id": "1_0_1_17",
+        "prediction": [
+            "Daytime\n",
+            "overcast\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_0474_night_rainy.png",
+        "time": "nighttime",
+        "weather": "rainy",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_0474_night_rainy.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "CODA2022_0474_night_rainy.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['clear', 'rainy', 'cloudy', 'snowy', 'overcast']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "rainy"
+        ],
+        "id": "1_0_1_18",
+        "prediction": [
+            "Nighttime\n",
+            "rainy\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_0504_daytime_rainy.png",
+        "time": "daytime",
+        "weather": "rainy",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_0504_daytime_rainy.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "CODA2022_0504_daytime_rainy.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['snowy', 'clear', 'overcast', 'rainy', 'cloudy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Daytime",
+            "rainy"
+        ],
+        "id": "1_0_1_19",
+        "prediction": [
+            "Daytime\n",
+            "overcast\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_0565_dawn&dusk_overcast.png",
+        "time": "dawn&dusk",
+        "weather": "overcast",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_0565_dawn&dusk_overcast.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Nighttime', 'Daytime']. Note that no explantion is needed.",
+            "CODA2022_0565_dawn&dusk_overcast.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['cloudy', 'rainy', 'snowy', 'overcast', 'clear']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "overcast"
+        ],
+        "id": "1_0_1_20",
+        "prediction": [
+            "Nighttime\n",
+            "Based on the visual features in the image, the weather condition is **overcast**.\n\nThe sky is a uniform, deep blue, indicating a lack of direct sunlight. The visibility is somewhat reduced due to the atmospheric conditions, and the road surface appears slightly damp or reflective, which is consistent with an overcast sky.\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_0604_daytime_clear.png",
+        "time": "daytime",
+        "weather": "clear",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_0604_daytime_clear.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Nighttime', 'Daytime']. Note that no explantion is needed.",
+            "CODA2022_0604_daytime_clear.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['clear', 'overcast', 'rainy', 'snowy', 'cloudy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Daytime",
+            "clear"
+        ],
+        "id": "1_0_1_21",
+        "prediction": [
+            "Daytime\n",
+            "Based on the visual features in the image, the weather condition is **cloudy**.\n\nThe sky is filled with a layer of white and gray clouds, which obscures the view of the sky and creates a hazy, muted appearance. The lighting is diffuse, lacking the sharp shadows or bright sunlight typically associated with clear or sunny weather.\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_0610_dawn&dusk_clear.png",
+        "time": "dawn&dusk",
+        "weather": "clear",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_0610_dawn&dusk_clear.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Nighttime', 'Daytime']. Note that no explantion is needed.",
+            "CODA2022_0610_dawn&dusk_clear.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['clear', 'snowy', 'cloudy', 'rainy', 'overcast']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "clear"
+        ],
+        "id": "1_0_1_22",
+        "prediction": [
+            "Daytime\n",
+            "Based on the visual features in the image, the weather condition is **overcast**.\n\n**Reasoning:**\n*   **Sky Condition:** The sky is a uniform, pale gray, indicating a lack of direct sunlight.\n*   **Lighting:** The light is diffuse and soft, casting no harsh shadows. This is characteristic of an overcast sky where the sun is obscured by clouds.\n*   **Atmosphere:** The overall image quality is slightly hazy, which is a common effect of thick clouds or fog, further supporting the \"overcast\" classification.\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_0642_night_clear.png",
+        "time": "nighttime",
+        "weather": "clear",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_0642_night_clear.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "CODA2022_0642_night_clear.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['snowy', 'overcast', 'cloudy', 'rainy', 'clear']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "clear"
+        ],
+        "id": "1_0_1_23",
+        "prediction": [
+            "Nighttime\n",
+            "Based on the visual features in the image, the weather condition is **clear**.\n\nThe sky is dark, indicating it is nighttime. The road surface appears wet, which is consistent with a clear night sky and potentially light rain or mist, but the overall visibility is high. There are no signs of snow, heavy clouds, or significant rain.\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_0673_daytime_clear.png",
+        "time": "daytime",
+        "weather": "clear",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_0673_daytime_clear.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "CODA2022_0673_daytime_clear.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['cloudy', 'clear', 'rainy', 'snowy', 'overcast']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Daytime",
+            "clear"
+        ],
+        "id": "1_0_1_24",
+        "prediction": [
+            "Daytime\n",
+            "Based on the visual features in the image, the weather condition is **cloudy**.\n\n**Reasoning:**\n1.  **Sky Color and Visibility:** The sky is a uniform, pale gray-blue, indicating that the sun is not directly shining. It is not bright white (clear) nor dark blue (partly cloudy), but rather a diffuse, overcast light.\n2.  **Cloud Cover:** There are no distinct white or gray clouds visible in the sky. The sky appears uniformly covered with a layer of clouds, which is the definition of an overcast sky.\n3.  **Lighting:** The lighting is flat and diffuse, casting soft shadows and lacking the harsh, direct sunlight typical of a clear day.\n\nTherefore, the most accurate description is **cloudy**.\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_0688_night_clear.png",
+        "time": "nighttime",
+        "weather": "clear",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_0688_night_clear.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "CODA2022_0688_night_clear.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['snowy', 'rainy', 'overcast', 'cloudy', 'clear']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "clear"
+        ],
+        "id": "1_0_1_25",
+        "prediction": [
+            "Nighttime\n",
+            "Based on the visual features in the image, the weather condition is **overcast**.\n\n**Reasoning:**\n*   **Sky Visibility:** The sky is very dark, indicating it is nighttime.\n*   **Lighting:** The streetlights are on, casting a warm yellow glow. However, the overall scene is dim and lacks the sharp, distinct shadows or bright highlights that would suggest a clear night sky.\n*   **Atmosphere:** There is a noticeable haze or mist in the air, particularly around the vehicle's lights and the distant streetlights. This hazy appearance is characteristic of an overcast sky where the sun is not directly overhead, scattering light and reducing visibility.\n*   **Contrast:** The contrast between the bright vehicle lights and the dark surroundings is typical of an overcast day where the sun is low or obscured.\n\nTherefore, the most appropriate classification is **overcast**.\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_0729_night_rainy.png",
+        "time": "nighttime",
+        "weather": "rainy",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_0729_night_rainy.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Nighttime', 'Daytime']. Note that no explantion is needed.",
+            "CODA2022_0729_night_rainy.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['snowy', 'overcast', 'rainy', 'cloudy', 'clear']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "rainy"
+        ],
+        "id": "1_0_1_26",
+        "prediction": [
+            "Nighttime\n",
+            "rainy\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_0755_daytime_clear.png",
+        "time": "daytime",
+        "weather": "clear",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_0755_daytime_clear.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "CODA2022_0755_daytime_clear.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['clear', 'rainy', 'snowy', 'overcast', 'cloudy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Daytime",
+            "clear"
+        ],
+        "id": "1_0_1_27",
+        "prediction": [
+            "Daytime\n",
+            "Based on the visual features in the image, the weather condition is **clear**.\n\n**Reasoning:**\n*   **Sky:** The sky is a bright, clear blue with no clouds visible.\n*   **Lighting:** The sunlight is bright and casts distinct shadows (e.g., from the trees and vehicles), indicating strong, direct light.\n*   **Atmosphere:** There is no visible precipitation, fog, or snow. The road surface is dry and reflective.\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_0756_night_overcast.png",
+        "time": "nighttime",
+        "weather": "overcast",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_0756_night_overcast.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "CODA2022_0756_night_overcast.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['snowy', 'overcast', 'rainy', 'clear', 'cloudy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "overcast"
+        ],
+        "id": "1_0_1_28",
+        "prediction": [
+            "Nighttime\n",
+            "clear\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_0758_dawn&dusk_overcast.png",
+        "time": "dawn&dusk",
+        "weather": "overcast",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_0758_dawn&dusk_overcast.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Nighttime', 'Daytime']. Note that no explantion is needed.",
+            "CODA2022_0758_dawn&dusk_overcast.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['rainy', 'snowy', 'clear', 'overcast', 'cloudy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "overcast"
+        ],
+        "id": "1_0_1_29",
+        "prediction": [
+            "Daytime\n",
+            "overcast\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_0782_night_overcast.png",
+        "time": "nighttime",
+        "weather": "overcast",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_0782_night_overcast.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "CODA2022_0782_night_overcast.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['overcast', 'rainy', 'cloudy', 'snowy', 'clear']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "overcast"
+        ],
+        "id": "1_0_1_30",
+        "prediction": [
+            "Nighttime\n",
+            "Based on the visual features in the image, the weather condition is **overcast**.\n\n**Reasoning:**\n*   **Sky Visibility:** The sky is completely black, indicating that the sun is not shining directly.\n*   **Lighting:** The streetlights and vehicle headlights are the primary sources of illumination, which is consistent with an overcast sky where direct sunlight is blocked by clouds.\n*   **Atmosphere:** The scene appears somewhat hazy or misty, which is a common characteristic of an overcast night or day.\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_0788_night_rainy.png",
+        "time": "nighttime",
+        "weather": "rainy",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_0788_night_rainy.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "CODA2022_0788_night_rainy.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['cloudy', 'clear', 'overcast', 'rainy', 'snowy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "rainy"
+        ],
+        "id": "1_0_1_31",
+        "prediction": [
+            "Nighttime\n",
+            "Based on the visual features in the image, the weather condition is **cloudy**.\n\n**Reasoning:**\n*   **Sky Visibility:** The sky is dark and lacks clear visibility of the sun or stars, indicating a lack of direct sunlight.\n*   **Lighting:** The scene is illuminated by artificial light sources (streetlights, vehicle headlights, and the red taillights of the truck), which are typical for nighttime conditions.\n*   **Atmospheric Conditions:** There are visible lens flares and slight haze or smog in the air, which are common effects when the atmosphere is not clear.\n*   **Overall Atmosphere:** The combination of darkness, artificial lighting, and atmospheric haze strongly suggests a cloudy or overcast night sky.\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_0795_night_overcast.png",
+        "time": "nighttime",
+        "weather": "overcast",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_0795_night_overcast.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Nighttime', 'Daytime']. Note that no explantion is needed.",
+            "CODA2022_0795_night_overcast.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['cloudy', 'overcast', 'clear', 'snowy', 'rainy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "overcast"
+        ],
+        "id": "1_0_1_32",
+        "prediction": [
+            "Nighttime\n",
+            "Based on the visual features in the image, the weather condition is **cloudy**.\n\nThe sky is a deep blue, indicating it is either early morning or late evening. The streetlights are on, and the scene is illuminated by artificial light, which is typical for such times. There are no signs of rain, snow, or clear skies.\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_0815_night_rainy.png",
+        "time": "nighttime",
+        "weather": "rainy",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_0815_night_rainy.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "CODA2022_0815_night_rainy.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['clear', 'rainy', 'overcast', 'cloudy', 'snowy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "rainy"
+        ],
+        "id": "1_0_1_33",
+        "prediction": [
+            "Nighttime\n",
+            "Based on the visual features in the image, the weather condition is **rainy**.\n\nHere's the reasoning:\n- **Lighting and Atmosphere**: The streetlights are bright and appear somewhat hazy or diffused, which is a common effect when it is raining.\n- **Ground Visibility**: The ground is wet and reflective, especially near the crosswalk where red taillights are visible. This indicates that the road surface is wet, which is a primary indicator of rain.\n- **Overall Scene**: The scene is dark and misty, consistent with nighttime conditions in a rainy environment.\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_0821_daytime_overcast.png",
+        "time": "daytime",
+        "weather": "overcast",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_0821_daytime_overcast.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "CODA2022_0821_daytime_overcast.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['rainy', 'clear', 'overcast', 'cloudy', 'snowy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Daytime",
+            "overcast"
+        ],
+        "id": "1_0_1_34",
+        "prediction": [
+            "Daytime\n",
+            "Based on the visual features in the image, the weather condition is **overcast**.\n\n**Reasoning:**\n*   **Sky Color:** The sky is a uniform, pale gray-blue, indicating diffuse, even lighting rather than the bright white of a clear day or the deep blue of a sunny day.\n*   **Cloud Cover:** While the sky is not black, it is not bright white. It appears hazy or misty, which is characteristic of an overcast day or a very hazy, cloudy day.\n*   **Lighting:** The light is flat and soft, typical of an overcast sky where sunlight is scattered by clouds.\n*   **Ground Visibility:** The visibility is somewhat reduced due to the haze, which is consistent with an overcast or cloudy day.\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_0863_night_clear.png",
+        "time": "nighttime",
+        "weather": "clear",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_0863_night_clear.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Nighttime', 'Daytime']. Note that no explantion is needed.",
+            "CODA2022_0863_night_clear.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['overcast', 'cloudy', 'rainy', 'clear', 'snowy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "clear"
+        ],
+        "id": "1_0_1_35",
+        "prediction": [
+            "Nighttime\n",
+            "Based on the visual features in the image, the weather condition is **overcast**.\n\nThe sky is completely black, and there are no visible clouds or stars. The lighting is extremely dim, suggesting that the sun is either not visible or is obscured by clouds. This lack of direct sunlight and the uniform darkness indicate an overcast sky.\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_0882_dawn&dusk_overcast.png",
+        "time": "dawn&dusk",
+        "weather": "overcast",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_0882_dawn&dusk_overcast.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Nighttime', 'Daytime']. Note that no explantion is needed.",
+            "CODA2022_0882_dawn&dusk_overcast.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['snowy', 'clear', 'overcast', 'rainy', 'cloudy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "overcast"
+        ],
+        "id": "1_0_1_36",
+        "prediction": [
+            "Nighttime\n",
+            "Based on the visual features in the image, the weather condition is **clear**.\n\nThe sky is a uniform, light blue, indicating it is not overcast. The road surface is dry and reflective, and there are no visible signs of rain, snow, or heavy clouds. The streetlights are on, which is typical for evening or early morning in many Chinese cities, but this does not indicate rain or snow.\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_0896_daytime_overcast.png",
+        "time": "daytime",
+        "weather": "overcast",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_0896_daytime_overcast.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Nighttime', 'Daytime']. Note that no explantion is needed.",
+            "CODA2022_0896_daytime_overcast.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['snowy', 'clear', 'cloudy', 'rainy', 'overcast']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Daytime",
+            "overcast"
+        ],
+        "id": "1_0_1_37",
+        "prediction": [
+            "Daytime\n",
+            "rainy\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_0912_night_overcast.png",
+        "time": "nighttime",
+        "weather": "overcast",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_0912_night_overcast.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "CODA2022_0912_night_overcast.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['cloudy', 'overcast', 'snowy', 'clear', 'rainy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "overcast"
+        ],
+        "id": "1_0_1_38",
+        "prediction": [
+            "Daytime\n",
+            "snowy\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_0917_daytime_snowy.png",
+        "time": "daytime",
+        "weather": "snowy",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_0917_daytime_snowy.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Nighttime', 'Daytime']. Note that no explantion is needed.",
+            "CODA2022_0917_daytime_snowy.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['snowy', 'overcast', 'cloudy', 'rainy', 'clear']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Daytime",
+            "snowy"
+        ],
+        "id": "1_0_1_39",
+        "prediction": [
+            "Daytime\n",
+            "overcast\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_0926_dawn&dusk_clear.png",
+        "time": "dawn&dusk",
+        "weather": "clear",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_0926_dawn&dusk_clear.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "CODA2022_0926_dawn&dusk_clear.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['clear', 'cloudy', 'snowy', 'overcast', 'rainy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "clear"
+        ],
+        "id": "1_0_1_40",
+        "prediction": [
+            "Daytime\n",
+            "Based on the visual features in the image, the weather condition is **clear**.\n\nThe sky is a uniform, light blue, indicating no clouds. The road surface is dry and reflective, and there are no visible signs of rain, snow, or heavy clouds.\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_0937_daytime_rainy.png",
+        "time": "daytime",
+        "weather": "rainy",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_0937_daytime_rainy.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "CODA2022_0937_daytime_rainy.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['clear', 'snowy', 'overcast', 'cloudy', 'rainy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Daytime",
+            "rainy"
+        ],
+        "id": "1_0_1_41",
+        "prediction": [
+            "Daytime\n",
+            "rainy\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_0939_daytime_overcast.png",
+        "time": "daytime",
+        "weather": "overcast",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_0939_daytime_overcast.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "CODA2022_0939_daytime_overcast.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['rainy', 'snowy', 'overcast', 'cloudy', 'clear']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Daytime",
+            "overcast"
+        ],
+        "id": "1_0_1_42",
+        "prediction": [
+            "Daytime\n",
+            "rainy\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_0948_dawn&dusk_rainy.png",
+        "time": "dawn&dusk",
+        "weather": "rainy",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_0948_dawn&dusk_rainy.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "CODA2022_0948_dawn&dusk_rainy.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['overcast', 'rainy', 'snowy', 'cloudy', 'clear']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "rainy"
+        ],
+        "id": "1_0_1_43",
+        "prediction": [
+            "Daytime\n",
+            "Based on the visual features in the image, the weather condition is **overcast**.\n\n**Reasoning:**\n*   **Sky Color:** The sky is a uniform, pale gray, indicating diffuse, even lighting rather than the bright white of a clear day or the blue of a sunny day.\n*   **Cloud Cover:** While there are no visible large cumulus clouds, the sky is uniformly gray, which is characteristic of an overcast sky.\n*   **Lighting:** The light is flat and soft, typical of an overcast day.\n*   **Other Visuals:** The presence of a dog and people suggests it is not a stormy or snowy day, and the lack of rain on the ground (though there are some wet patches) supports an overcast condition.\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_0951_dawn&dusk_clear.png",
+        "time": "dawn&dusk",
+        "weather": "clear",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_0951_dawn&dusk_clear.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Nighttime', 'Daytime']. Note that no explantion is needed.",
+            "CODA2022_0951_dawn&dusk_clear.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['cloudy', 'rainy', 'overcast', 'clear', 'snowy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "clear"
+        ],
+        "id": "1_0_1_44",
+        "prediction": [
+            "Daytime\n",
+            "Based on the visual features in the image, the weather condition is:\n\n**cloudy**\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_0955_daytime_clear.png",
+        "time": "daytime",
+        "weather": "clear",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_0955_daytime_clear.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Nighttime', 'Daytime']. Note that no explantion is needed.",
+            "CODA2022_0955_daytime_clear.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['rainy', 'clear', 'cloudy', 'snowy', 'overcast']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Daytime",
+            "clear"
+        ],
+        "id": "1_0_1_45",
+        "prediction": [
+            "Daytime\n",
+            "Based on the visual features in the image, the weather condition is **rainy**.\n\nThis is indicated by the presence of visible raindrops on the camera lens, the greyish, overcast sky, and the wet road surface.\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_0982_dawn&dusk_clear.png",
+        "time": "dawn&dusk",
+        "weather": "clear",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_0982_dawn&dusk_clear.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Nighttime', 'Daytime']. Note that no explantion is needed.",
+            "CODA2022_0982_dawn&dusk_clear.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['cloudy', 'rainy', 'clear', 'snowy', 'overcast']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "clear"
+        ],
+        "id": "1_0_1_46",
+        "prediction": [
+            "Daytime\n",
+            "overcast\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_0992_daytime_rainy.png",
+        "time": "daytime",
+        "weather": "rainy",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_0992_daytime_rainy.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Nighttime', 'Daytime']. Note that no explantion is needed.",
+            "CODA2022_0992_daytime_rainy.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['rainy', 'overcast', 'snowy', 'cloudy', 'clear']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Daytime",
+            "rainy"
+        ],
+        "id": "1_0_1_47",
+        "prediction": [
+            "Daytime\n",
+            "Based on the visual features in the image, the weather condition is **overcast**.\n\nHere's the reasoning:\n- The sky is a uniform, bright white, indicating no direct sunlight.\n- The ground appears wet and reflective, which is a common sign of rain or heavy overcast skies.\n- There are no visible clouds or distinct weather patterns, but the overall brightness and lack of direct light suggest an overcast day.\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_1050_daytime_rainy.png",
+        "time": "daytime",
+        "weather": "rainy",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_1050_daytime_rainy.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Nighttime', 'Daytime']. Note that no explantion is needed.",
+            "CODA2022_1050_daytime_rainy.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['overcast', 'snowy', 'cloudy', 'clear', 'rainy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Daytime",
+            "rainy"
+        ],
+        "id": "1_0_1_48",
+        "prediction": [
+            "Daytime\n",
+            "Based on the visual features in the image, the weather condition is **overcast**.\n\n**Reasoning:**\n*   **Sky:** The sky is completely covered with a uniform layer of gray clouds, indicating a lack of direct sunlight.\n*   **Lighting:** The lighting is flat and diffuse, with no harsh shadows cast by objects like the streetlights or the building on the right. This is characteristic of an overcast day.\n*   **Atmosphere:** The scene appears slightly hazy or misty, which is often associated with overcast weather conditions.\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_1079_night_rainy.png",
+        "time": "nighttime",
+        "weather": "rainy",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_1079_night_rainy.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "CODA2022_1079_night_rainy.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['rainy', 'snowy', 'cloudy', 'overcast', 'clear']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "rainy"
+        ],
+        "id": "1_0_1_49",
+        "prediction": [
+            "Nighttime\n",
+            "Based on the visual features in the image, the weather condition is **overcast**.\n\n**Reasoning:**\nThe image is taken at night, and the sky is dark. The lighting is dim and diffuse, lacking the sharp, direct shadows or bright highlights that would indicate clear or sunny weather. The ground is dark, and there are no distinct clouds visible, which is consistent with an overcast sky.\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_1080_dawn&dusk_clear.png",
+        "time": "dawn&dusk",
+        "weather": "clear",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_1080_dawn&dusk_clear.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Nighttime', 'Daytime']. Note that no explantion is needed.",
+            "CODA2022_1080_dawn&dusk_clear.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['rainy', 'overcast', 'cloudy', 'clear', 'snowy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "clear"
+        ],
+        "id": "1_0_1_50",
+        "prediction": [
+            "Nighttime\n",
+            "Based on the visual features in the image, the weather condition is **clear**.\n\nThe sky is a deep blue, indicating it is not raining or snowing. The road surface is visible and reflective, suggesting it is dry. There are no signs of clouds obscuring the view, and the lighting is consistent with a clear, possibly overcast or twilight sky.\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_1088_daytime_overcast.png",
+        "time": "daytime",
+        "weather": "overcast",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_1088_daytime_overcast.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "CODA2022_1088_daytime_overcast.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['snowy', 'rainy', 'cloudy', 'overcast', 'clear']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Daytime",
+            "overcast"
+        ],
+        "id": "1_0_1_51",
+        "prediction": [
+            "Daytime\n",
+            "overcast\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_1145_daytime_rainy.png",
+        "time": "daytime",
+        "weather": "rainy",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_1145_daytime_rainy.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Nighttime', 'Daytime']. Note that no explantion is needed.",
+            "CODA2022_1145_daytime_rainy.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['cloudy', 'overcast', 'rainy', 'snowy', 'clear']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Daytime",
+            "rainy"
+        ],
+        "id": "1_0_1_52",
+        "prediction": [
+            "Daytime\n",
+            "Based on the visual features in the image, the weather condition is **cloudy**.\n\nThe sky is a uniform gray, indicating a lack of direct sunlight. The road surface appears wet, which is consistent with overcast weather conditions.\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_1159_dawn&dusk_overcast.png",
+        "time": "dawn&dusk",
+        "weather": "overcast",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_1159_dawn&dusk_overcast.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "CODA2022_1159_dawn&dusk_overcast.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['snowy', 'cloudy', 'clear', 'rainy', 'overcast']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "overcast"
+        ],
+        "id": "1_0_1_53",
+        "prediction": [
+            "Daytime\n",
+            "overcast\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_1281_dawn&dusk_overcast.png",
+        "time": "dawn&dusk",
+        "weather": "overcast",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_1281_dawn&dusk_overcast.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "CODA2022_1281_dawn&dusk_overcast.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['clear', 'snowy', 'overcast', 'rainy', 'cloudy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "overcast"
+        ],
+        "id": "1_0_1_54",
+        "prediction": [
+            "Daytime\n",
+            "overcast\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_1320_dawn&dusk_rainy.png",
+        "time": "dawn&dusk",
+        "weather": "rainy",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_1320_dawn&dusk_rainy.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Nighttime', 'Daytime']. Note that no explantion is needed.",
+            "CODA2022_1320_dawn&dusk_rainy.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['snowy', 'clear', 'cloudy', 'overcast', 'rainy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "rainy"
+        ],
+        "id": "1_0_1_55",
+        "prediction": [
+            "Nighttime\n",
+            "rainy\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_1329_dawn&dusk_rainy.png",
+        "time": "dawn&dusk",
+        "weather": "rainy",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_1329_dawn&dusk_rainy.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "CODA2022_1329_dawn&dusk_rainy.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['clear', 'rainy', 'cloudy', 'overcast', 'snowy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "rainy"
+        ],
+        "id": "1_0_1_56",
+        "prediction": [
+            "Nighttime\n",
+            "Based on the visual features in the image, the weather condition is **rainy**.\n\nThis is indicated by the wet road surface, the visible water droplets on the windshield, and the overall blurriness of the image. Additionally, the sky appears overcast with a blue hue, which is typical for rainy or cloudy weather.\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_1382_night_snowy.png",
+        "time": "nighttime",
+        "weather": "snowy",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_1382_night_snowy.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Nighttime', 'Daytime']. Note that no explantion is needed.",
+            "CODA2022_1382_night_snowy.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['cloudy', 'rainy', 'overcast', 'clear', 'snowy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "snowy"
+        ],
+        "id": "1_0_1_57",
+        "prediction": [
+            "Nighttime\n",
+            "Based on the visual features in the image, the weather condition is **cloudy**.\n\nThe image is taken at night, and while the streetlights are on, the overall scene is dark and lacks clear visibility. The visibility is significantly reduced due to the presence of clouds or a light layer of precipitation, which is consistent with a cloudy or overcast night.\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_1424_daytime_snowy.png",
+        "time": "daytime",
+        "weather": "snowy",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_1424_daytime_snowy.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Nighttime', 'Daytime']. Note that no explantion is needed.",
+            "CODA2022_1424_daytime_snowy.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['cloudy', 'overcast', 'clear', 'snowy', 'rainy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Daytime",
+            "snowy"
+        ],
+        "id": "1_0_1_58",
+        "prediction": [
+            "Daytime\n",
+            "cloudy\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_1454_dawn&dusk_overcast.png",
+        "time": "dawn&dusk",
+        "weather": "overcast",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_1454_dawn&dusk_overcast.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Nighttime', 'Daytime']. Note that no explantion is needed.",
+            "CODA2022_1454_dawn&dusk_overcast.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['cloudy', 'rainy', 'snowy', 'clear', 'overcast']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "overcast"
+        ],
+        "id": "1_0_1_59",
+        "prediction": [
+            "Daytime\n",
+            "overcast\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_1480_dawn&dusk_overcast.png",
+        "time": "dawn&dusk",
+        "weather": "overcast",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_1480_dawn&dusk_overcast.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "CODA2022_1480_dawn&dusk_overcast.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['rainy', 'overcast', 'cloudy', 'clear', 'snowy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "overcast"
+        ],
+        "id": "1_0_1_60",
+        "prediction": [
+            "Nighttime\n",
+            "snowy\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_1719_daytime_snowy.png",
+        "time": "daytime",
+        "weather": "snowy",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_1719_daytime_snowy.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "CODA2022_1719_daytime_snowy.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['overcast', 'cloudy', 'snowy', 'rainy', 'clear']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Daytime",
+            "snowy"
+        ],
+        "id": "1_0_1_61",
+        "prediction": [
+            "Daytime\n",
+            "Based on the visual features in the image, the weather condition is **overcast**.\n\nThe sky is a uniform, gray-white, indicating a lack of direct sunlight. The ground appears wet and muddy, with patches of melting snow or ice visible, which is consistent with an overcast day.\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_1895_night_overcast.png",
+        "time": "nighttime",
+        "weather": "overcast",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_1895_night_overcast.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "CODA2022_1895_night_overcast.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['overcast', 'snowy', 'rainy', 'cloudy', 'clear']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "overcast"
+        ],
+        "id": "1_0_1_62",
+        "prediction": [
+            "Nighttime\n",
+            "rainy\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_2039_dawn&dusk_clear.png",
+        "time": "dawn&dusk",
+        "weather": "clear",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_2039_dawn&dusk_clear.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Nighttime', 'Daytime']. Note that no explantion is needed.",
+            "CODA2022_2039_dawn&dusk_clear.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['clear', 'snowy', 'overcast', 'rainy', 'cloudy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "clear"
+        ],
+        "id": "1_0_1_63",
+        "prediction": [
+            "Daytime\n",
+            "Based on the visual features in the image, the weather condition is **overcast**.\n\n**Reasoning:**\n*   **Sky Color:** The sky is a pale, uniform grayish-blue, indicating diffuse, even lighting rather than the bright white of a clear day or the harsh shadows of an overcast day.\n*   **Lighting:** The light is soft and lacks the sharp contrast of direct sunlight.\n*   **Vegetation:** The trees on the right side are bare, which is typical for late autumn or winter, but does not indicate rain.\n*   **Overall Atmosphere:** The scene appears hazy and misty, which is a common characteristic of an overcast day.\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_2137_daytime_clear.png",
+        "time": "daytime",
+        "weather": "clear",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_2137_daytime_clear.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "CODA2022_2137_daytime_clear.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['overcast', 'cloudy', 'rainy', 'clear', 'snowy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Daytime",
+            "clear"
+        ],
+        "id": "1_0_1_64",
+        "prediction": [
+            "Daytime\n",
+            "Based on the visual features in the image, the weather condition is **clear**.\n\nThe sky is a deep, uniform blue with no clouds visible. The lighting is bright and direct, casting distinct shadows on the road and objects, which indicates strong sunlight. There are no signs of rain, snow, or overcast conditions.\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_2455_dawn&dusk_rainy.png",
+        "time": "dawn&dusk",
+        "weather": "rainy",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_2455_dawn&dusk_rainy.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Nighttime', 'Daytime']. Note that no explantion is needed.",
+            "CODA2022_2455_dawn&dusk_rainy.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['overcast', 'cloudy', 'clear', 'snowy', 'rainy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "rainy"
+        ],
+        "id": "1_0_1_65",
+        "prediction": [
+            "Nighttime\n",
+            "Based on the visual features in the image, the weather condition is **overcast**.\n\nHere's the reasoning:\n- The sky is a dark blue, indicating it is nighttime.\n- The road surface appears wet and reflective, which is a common sign of rain or heavy precipitation.\n- The streetlights are bright and appear to be on, suggesting visibility is low, which is typical for rainy or overcast conditions.\n- The overall scene is dim and lacks the distinct white or gray clouds of a clear night sky.\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_2463_daytime_snowy.png",
+        "time": "daytime",
+        "weather": "snowy",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_2463_daytime_snowy.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Nighttime', 'Daytime']. Note that no explantion is needed.",
+            "CODA2022_2463_daytime_snowy.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['snowy', 'overcast', 'rainy', 'cloudy', 'clear']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Daytime",
+            "snowy"
+        ],
+        "id": "1_0_1_66",
+        "prediction": [
+            "Daytime\n",
+            "clear\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_2529_dawn&dusk_overcast.png",
+        "time": "dawn&dusk",
+        "weather": "overcast",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_2529_dawn&dusk_overcast.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "CODA2022_2529_dawn&dusk_overcast.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['rainy', 'clear', 'snowy', 'cloudy', 'overcast']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "overcast"
+        ],
+        "id": "1_0_1_67",
+        "prediction": [
+            "Daytime\n",
+            "Based on the visual features in the image, the weather condition is **rainy**.\n\nThis is indicated by the presence of light rain visible on the road surface, which causes reflections and slight wetness on the asphalt. Additionally, the overall scene appears somewhat overcast or misty, with a grayish, diffused light quality typical of rainy weather.\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_2709_daytime_rainy.png",
+        "time": "daytime",
+        "weather": "rainy",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_2709_daytime_rainy.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "CODA2022_2709_daytime_rainy.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['overcast', 'clear', 'rainy', 'snowy', 'cloudy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Daytime",
+            "rainy"
+        ],
+        "id": "1_0_1_68",
+        "prediction": [
+            "Daytime\n",
+            "overcast\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_2723_night_clear.png",
+        "time": "nighttime",
+        "weather": "clear",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_2723_night_clear.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "CODA2022_2723_night_clear.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['clear', 'overcast', 'rainy', 'snowy', 'cloudy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "clear"
+        ],
+        "id": "1_0_1_69",
+        "prediction": [
+            "Nighttime\n",
+            "Based on the visual features in the image, the weather condition is **clear**.\n\nThe image is taken at night, and while the visibility is low due to darkness and potential glare, the sky is not dark or overcast. The road surface is visible, and the lights from the vehicles are relatively distinct, suggesting that the sky is not obscured by clouds or heavy precipitation.\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_2859_dawn&dusk_rainy.png",
+        "time": "dawn&dusk",
+        "weather": "rainy",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_2859_dawn&dusk_rainy.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "CODA2022_2859_dawn&dusk_rainy.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['overcast', 'snowy', 'clear', 'rainy', 'cloudy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "rainy"
+        ],
+        "id": "1_0_1_70",
+        "prediction": [
+            "Nighttime\n",
+            "rainy\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_2867_night_overcast.png",
+        "time": "nighttime",
+        "weather": "overcast",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_2867_night_overcast.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "CODA2022_2867_night_overcast.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['cloudy', 'snowy', 'rainy', 'clear', 'overcast']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "overcast"
+        ],
+        "id": "1_0_1_71",
+        "prediction": [
+            "Nighttime\n",
+            "rainy\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_2901_night_rainy.png",
+        "time": "nighttime",
+        "weather": "rainy",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_2901_night_rainy.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "CODA2022_2901_night_rainy.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['overcast', 'rainy', 'clear', 'cloudy', 'snowy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "rainy"
+        ],
+        "id": "1_0_1_72",
+        "prediction": [
+            "Nighttime\n",
+            "Based on the visual features in the image, the weather condition is **cloudy**.\n\nThe sky is dark and hazy, and there are visible water droplets or condensation on the camera lens, which is a common occurrence when the weather is overcast or misty.\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_3030_daytime_snowy.png",
+        "time": "daytime",
+        "weather": "snowy",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_3030_daytime_snowy.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "CODA2022_3030_daytime_snowy.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['cloudy', 'snowy', 'clear', 'overcast', 'rainy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Daytime",
+            "snowy"
+        ],
+        "id": "1_0_1_73",
+        "prediction": [
+            "Daytime\n",
+            "clear\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_3113_daytime_overcast.png",
+        "time": "daytime",
+        "weather": "overcast",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_3113_daytime_overcast.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "CODA2022_3113_daytime_overcast.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['snowy', 'rainy', 'overcast', 'cloudy', 'clear']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Daytime",
+            "overcast"
+        ],
+        "id": "1_0_1_74",
+        "prediction": [
+            "Daytime\n",
+            "overcast\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_3155_dawn&dusk_clear.png",
+        "time": "dawn&dusk",
+        "weather": "clear",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_3155_dawn&dusk_clear.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Nighttime', 'Daytime']. Note that no explantion is needed.",
+            "CODA2022_3155_dawn&dusk_clear.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['cloudy', 'overcast', 'snowy', 'clear', 'rainy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "clear"
+        ],
+        "id": "1_0_1_75",
+        "prediction": [
+            "Daytime\n",
+            "Based on the visual features in the image, the weather condition is **cloudy**.\n\nThe sky is filled with gray and white clouds, and the lighting is diffuse, lacking the harsh shadows or bright sunlight typically associated with clear or sunny weather.\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_3279_daytime_clear.png",
+        "time": "daytime",
+        "weather": "clear",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_3279_daytime_clear.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Nighttime', 'Daytime']. Note that no explantion is needed.",
+            "CODA2022_3279_daytime_clear.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['clear', 'overcast', 'cloudy', 'snowy', 'rainy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Daytime",
+            "clear"
+        ],
+        "id": "1_0_1_76",
+        "prediction": [
+            "Daytime\n",
+            "Based on the visual features in the image, the weather condition is **overcast**.\n\n**Reasoning:**\n*   **Sky Condition:** The sky is a uniform, pale gray-blue, indicating a lack of direct sunlight.\n*   **Atmosphere:** There is a noticeable haze or mist that obscures the details of the trees and distant power lines, which is characteristic of fog or low-lying clouds.\n*   **Visibility:** The visibility is reduced, making distant objects appear hazy and indistinct.\n*   **Lighting:** The light is diffuse and soft, rather than the harsh, direct sunlight typical of a clear day.\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_3315_dawn&dusk_rainy.png",
+        "time": "dawn&dusk",
+        "weather": "rainy",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_3315_dawn&dusk_rainy.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "CODA2022_3315_dawn&dusk_rainy.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['snowy', 'clear', 'rainy', 'cloudy', 'overcast']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "rainy"
+        ],
+        "id": "1_0_1_77",
+        "prediction": [
+            "Nighttime\n",
+            "rainy\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_3324_night_rainy.png",
+        "time": "nighttime",
+        "weather": "rainy",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_3324_night_rainy.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "CODA2022_3324_night_rainy.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['cloudy', 'snowy', 'rainy', 'overcast', 'clear']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "rainy"
+        ],
+        "id": "1_0_1_78",
+        "prediction": [
+            "Nighttime\n",
+            "rainy\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_3383_daytime_rainy.png",
+        "time": "daytime",
+        "weather": "rainy",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_3383_daytime_rainy.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Nighttime', 'Daytime']. Note that no explantion is needed.",
+            "CODA2022_3383_daytime_rainy.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['cloudy', 'rainy', 'snowy', 'clear', 'overcast']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Daytime",
+            "rainy"
+        ],
+        "id": "1_0_1_79",
+        "prediction": [
+            "Daytime\n",
+            "rainy\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_3438_dawn&dusk_overcast.png",
+        "time": "dawn&dusk",
+        "weather": "overcast",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_3438_dawn&dusk_overcast.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "CODA2022_3438_dawn&dusk_overcast.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['snowy', 'cloudy', 'overcast', 'rainy', 'clear']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "overcast"
+        ],
+        "id": "1_0_1_80",
+        "prediction": [
+            "Daytime\n",
+            "overcast\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_3533_night_snowy.png",
+        "time": "nighttime",
+        "weather": "snowy",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_3533_night_snowy.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "CODA2022_3533_night_snowy.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['cloudy', 'overcast', 'clear', 'snowy', 'rainy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "snowy"
+        ],
+        "id": "1_0_1_81",
+        "prediction": [
+            "Nighttime\n",
+            "Based on the visual features in the image, the weather condition is **overcast**.\n\n**Reasoning:**\nThe image is extremely dark, with a significant amount of black sky. The lighting is low, and there are no distinct shadows or bright areas visible. The blue light on the signboard is likely a reflection or a distant light source, but it does not indicate clear visibility. The overall darkness and lack of sunlight or clouds suggest that the sky is covered, which corresponds to an overcast condition.\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_3552_night_snowy.png",
+        "time": "nighttime",
+        "weather": "snowy",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_3552_night_snowy.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "CODA2022_3552_night_snowy.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['overcast', 'rainy', 'snowy', 'cloudy', 'clear']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "snowy"
+        ],
+        "id": "1_0_1_82",
+        "prediction": [
+            "Nighttime\n",
+            "Based on the visual features in the image, the weather condition is **cloudy**.\n\nThe sky is dark and overcast, with no visible sun or clear blue patches. The scene is illuminated by artificial lights (street lamps and the red neon sign), which are typical of nighttime conditions. The overall darkness and lack of direct sunlight suggest that the sky is covered with clouds.\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_3585_night_clear.png",
+        "time": "nighttime",
+        "weather": "clear",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_3585_night_clear.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Nighttime', 'Daytime']. Note that no explantion is needed.",
+            "CODA2022_3585_night_clear.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['rainy', 'snowy', 'clear', 'cloudy', 'overcast']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "clear"
+        ],
+        "id": "1_0_1_83",
+        "prediction": [
+            "Nighttime\n",
+            "Based on the visual features in the image, the weather condition is **rainy**.\n\nHere's the reasoning:\n- The sky is very dark, indicating it is nighttime.\n- There are streaks of light and reflections on the windshield, which are common when rain is present.\n- The ground appears wet and reflective, especially in the areas illuminated by the headlights and streetlights.\n- The overall scene is dim and wet, consistent with rainy conditions.\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_3648_night_overcast.png",
+        "time": "nighttime",
+        "weather": "overcast",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_3648_night_overcast.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "CODA2022_3648_night_overcast.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['clear', 'snowy', 'cloudy', 'rainy', 'overcast']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "overcast"
+        ],
+        "id": "1_0_1_84",
+        "prediction": [
+            "Daytime\n",
+            "Based on the visual features in the image, the weather condition is **snowy**.\n\nHere is the reasoning:\n- **Snow on the ground**: The road surface and the grassy areas along the roadside are covered in patches of white, indicating recent or ongoing snowfall.\n- **Lighting and Atmosphere**: The sky is hazy and pale, which is a common effect of snow or fog reducing visibility.\n- **Trees**: The trees in the background are bare and lack leaves, which is typical for winter conditions.\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_3891_daytime_overcast.png",
+        "time": "daytime",
+        "weather": "overcast",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_3891_daytime_overcast.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "CODA2022_3891_daytime_overcast.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['overcast', 'snowy', 'cloudy', 'clear', 'rainy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Daytime",
+            "overcast"
+        ],
+        "id": "1_0_1_85",
+        "prediction": [
+            "Daytime\n",
+            "overcast\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_3919_dawn&dusk_rainy.png",
+        "time": "dawn&dusk",
+        "weather": "rainy",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_3919_dawn&dusk_rainy.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "CODA2022_3919_dawn&dusk_rainy.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['rainy', 'cloudy', 'overcast', 'snowy', 'clear']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "rainy"
+        ],
+        "id": "1_0_1_86",
+        "prediction": [
+            "Daytime\n",
+            "Based on the visual features in the image, the weather condition is **overcast**.\n\nThe sky is a uniform, heavy gray, indicating a lack of direct sunlight. The road surface appears wet, which is consistent with an overcast sky that often brings it to a temperature where the ground is damp.\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_3922_dawn&dusk_clear.png",
+        "time": "dawn&dusk",
+        "weather": "clear",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_3922_dawn&dusk_clear.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Nighttime', 'Daytime']. Note that no explantion is needed.",
+            "CODA2022_3922_dawn&dusk_clear.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['clear', 'cloudy', 'snowy', 'rainy', 'overcast']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "clear"
+        ],
+        "id": "1_0_1_87",
+        "prediction": [
+            "Nighttime\n",
+            "rainy\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_4049_night_rainy.png",
+        "time": "nighttime",
+        "weather": "rainy",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_4049_night_rainy.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "CODA2022_4049_night_rainy.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['snowy', 'cloudy', 'clear', 'rainy', 'overcast']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "rainy"
+        ],
+        "id": "1_0_1_88",
+        "prediction": [
+            "Nighttime\n",
+            "clear\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_4066_night_clear.png",
+        "time": "nighttime",
+        "weather": "clear",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_4066_night_clear.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "CODA2022_4066_night_clear.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['clear', 'cloudy', 'snowy', 'rainy', 'overcast']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "clear"
+        ],
+        "id": "1_0_1_89",
+        "prediction": [
+            "Nighttime\n",
+            "Based on the visual features in the image, the weather condition is **clear**.\n\nThe image shows a well-lit street at night with bright streetlights illuminating the road and trees. There are no visible signs of rain, snow, or clouds. The visibility is good, and the lighting suggests a clear night sky.\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_4094_dawn&dusk_rainy.png",
+        "time": "dawn&dusk",
+        "weather": "rainy",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_4094_dawn&dusk_rainy.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Nighttime', 'Daytime']. Note that no explantion is needed.",
+            "CODA2022_4094_dawn&dusk_rainy.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['cloudy', 'clear', 'rainy', 'overcast', 'snowy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "rainy"
+        ],
+        "id": "1_0_1_90",
+        "prediction": [
+            "Nighttime\n",
+            "Based on the visual features in the image, the weather condition is **overcast**.\n\n**Reasoning:**\n*   **Sky Visibility:** The sky is dark, indicating it is nighttime.\n*   **Lighting:** The scene is illuminated by artificial light sources (streetlights, building windows, and the car's headlights). There are no strong, distinct shadows cast by objects, which is characteristic of an overcast sky where the sun is not directly overhead.\n*   **Ground Reflections:** The ground appears relatively flat and lacks the sharp, high-contrast reflections typical of clear or rainy conditions. The overall lighting is diffuse and soft, consistent with an overcast day.\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_4132_daytime_clear.png",
+        "time": "daytime",
+        "weather": "clear",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_4132_daytime_clear.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Nighttime', 'Daytime']. Note that no explantion is needed.",
+            "CODA2022_4132_daytime_clear.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['clear', 'overcast', 'snowy', 'rainy', 'cloudy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Daytime",
+            "clear"
+        ],
+        "id": "1_0_1_91",
+        "prediction": [
+            "Daytime\n",
+            "Based on the visual features in the image, the weather condition is **clear**.\n\nThe sky is a uniform light blue, indicating no clouds. The road surface is dry and reflective, and there are no visible signs of rain, snow, or heavy fog.\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_4135_dawn&dusk_overcast.png",
+        "time": "dawn&dusk",
+        "weather": "overcast",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_4135_dawn&dusk_overcast.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Nighttime', 'Daytime']. Note that no explantion is needed.",
+            "CODA2022_4135_dawn&dusk_overcast.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['snowy', 'overcast', 'clear', 'rainy', 'cloudy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "overcast"
+        ],
+        "id": "1_0_1_92",
+        "prediction": [
+            "Nighttime\n",
+            "snowy\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_4229_night_clear.png",
+        "time": "nighttime",
+        "weather": "clear",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_4229_night_clear.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "CODA2022_4229_night_clear.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['clear', 'overcast', 'snowy', 'cloudy', 'rainy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "clear"
+        ],
+        "id": "1_0_1_93",
+        "prediction": [
+            "Nighttime\n",
+            "clear\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_4525_daytime_rainy.png",
+        "time": "daytime",
+        "weather": "rainy",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_4525_daytime_rainy.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Nighttime', 'Daytime']. Note that no explantion is needed.",
+            "CODA2022_4525_daytime_rainy.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['rainy', 'overcast', 'cloudy', 'clear', 'snowy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Daytime",
+            "rainy"
+        ],
+        "id": "1_0_1_94",
+        "prediction": [
+            "Daytime\n",
+            "rainy\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_4777_night_overcast.png",
+        "time": "nighttime",
+        "weather": "overcast",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_4777_night_overcast.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "CODA2022_4777_night_overcast.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['overcast', 'clear', 'rainy', 'snowy', 'cloudy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "overcast"
+        ],
+        "id": "1_0_1_95",
+        "prediction": [
+            "Nighttime\n",
+            "Based on the visual features in the image, the weather condition is **snowy**.\n\nHere's the reasoning:\n- **Snow on the ground**: The ground, particularly the area around the green dumpster and the base of the building on the right, is covered in a layer of white, powdery material.\n- **Lighting**: The scene is very dark, which is typical for nighttime conditions.\n- **Context**: The presence of a large, snow-covered dumpster suggests that the area is likely a residential or commercial zone where snow is common.\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_4792_night_rainy.png",
+        "time": "nighttime",
+        "weather": "rainy",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_4792_night_rainy.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "CODA2022_4792_night_rainy.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['snowy', 'overcast', 'rainy', 'clear', 'cloudy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "rainy"
+        ],
+        "id": "1_0_1_96",
+        "prediction": [
+            "Nighttime\n",
+            "Based on the visual features in the image, the weather condition is **clear**.\n\nThe image is taken at night, and the visibility is good enough to see the streetlights, the road surface, and the surrounding trees. There are no signs of snow, heavy rain, or clouds obscuring the view.\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_4794_night_clear.png",
+        "time": "nighttime",
+        "weather": "clear",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_4794_night_clear.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "CODA2022_4794_night_clear.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['rainy', 'overcast', 'clear', 'cloudy', 'snowy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "clear"
+        ],
+        "id": "1_0_1_97",
+        "prediction": [
+            "Nighttime\n",
+            "clear\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_4818_daytime_snowy.png",
+        "time": "daytime",
+        "weather": "snowy",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_4818_daytime_snowy.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "CODA2022_4818_daytime_snowy.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['clear', 'rainy', 'cloudy', 'snowy', 'overcast']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Daytime",
+            "snowy"
+        ],
+        "id": "1_0_1_98",
+        "prediction": [
+            "Daytime\n",
+            "snowy\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_4857_dawn&dusk_clear.png",
+        "time": "dawn&dusk",
+        "weather": "clear",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_4857_dawn&dusk_clear.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Nighttime', 'Daytime']. Note that no explantion is needed.",
+            "CODA2022_4857_dawn&dusk_clear.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['clear', 'cloudy', 'rainy', 'overcast', 'snowy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "clear"
+        ],
+        "id": "1_0_1_99",
+        "prediction": [
+            "Daytime\n",
+            "Based on the visual features in the image, the weather condition is **overcast**.\n\nThis is indicated by the bright, diffuse light that illuminates the scene without creating harsh shadows, and the presence of a white sky visible through the trees.\n"
+        ]
+    },
+    {
+        "image_path": "CODA2022_4866_daytime_rainy.png",
+        "time": "daytime",
+        "weather": "rainy",
+        "venue": "CODA2022",
+        "country": "China",
+        "questions": [
+            "CODA2022_4866_daytime_rainy.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Nighttime', 'Daytime']. Note that no explantion is needed.",
+            "CODA2022_4866_daytime_rainy.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['rainy', 'overcast', 'cloudy', 'clear', 'snowy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Daytime",
+            "rainy"
+        ],
+        "id": "1_0_1_100",
+        "prediction": [
+            "Daytime\n",
+            "Based on the visual features in the image, the weather condition is **overcast**.\n\nThe sky is a uniform, gray-white color, indicating a lack of direct sunlight. The ground is uniformly gray, which is typical for overcast weather. There are no visible signs of rain (like wet pavement or droplets), nor is there any snow or clear sky.\n"
+        ]
+    },
+    {
+        "image_path": "HAD_change_lane_train1074_frame_0430.png",
+        "time": "daytime",
+        "weather": "rainy",
+        "venue": "HAD",
+        "country": "America",
+        "questions": [
+            "HAD_change_lane_train1074_frame_0430.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Nighttime', 'Daytime']. Note that no explantion is needed.",
+            "HAD_change_lane_train1074_frame_0430.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['rainy', 'cloudy', 'clear', 'overcast', 'snowy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Daytime",
+            "rainy"
+        ],
+        "id": "1_0_1_101",
+        "prediction": [
+            "Daytime\n",
+            "Based on the visual features in the image, the weather condition is **cloudy**.\n\nThe sky is filled with large, white and gray clouds, and the lighting is diffuse, suggesting overcast conditions.\n"
+        ]
+    },
+    {
+        "image_path": "HAD_change_lane_train1518_frame_0100.png",
+        "time": "daytime",
+        "weather": "clear",
+        "venue": "HAD",
+        "country": "America",
+        "questions": [
+            "HAD_change_lane_train1518_frame_0100.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "HAD_change_lane_train1518_frame_0100.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['clear', 'cloudy', 'snowy', 'rainy', 'overcast']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Daytime",
+            "clear"
+        ],
+        "id": "1_0_1_102",
+        "prediction": [
+            "Daytime\n",
+            "Based on the visual features in the image, the weather condition is **clear**.\n\n**Reasoning:**\n*   **Sky:** The sky is a deep, uniform blue with no clouds visible.\n*   **Lighting:** The sunlight is bright and harsh, casting distinct shadows on the road and vehicles (e.g., the shadow of the bus and the SUV). This indicates strong, direct sunlight.\n*   **Atmosphere:** There is no haze, fog, or mist. The visibility is high.\n\nTherefore, the weather is clear.\n"
+        ]
+    },
+    {
+        "image_path": "HAD_change_lane_train2402_frame_0220.png",
+        "time": "daytime",
+        "weather": "clear",
+        "venue": "HAD",
+        "country": "America",
+        "questions": [
+            "HAD_change_lane_train2402_frame_0220.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "HAD_change_lane_train2402_frame_0220.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['clear', 'rainy', 'cloudy', 'snowy', 'overcast']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Daytime",
+            "clear"
+        ],
+        "id": "1_0_1_103",
+        "prediction": [
+            "Daytime\n",
+            "Based on the visual features in the image, the weather condition is **cloudy**.\n\nThis is indicated by the bright, white sky with scattered clouds, the strong lens flare from the sun, and the overall overcast lighting.\n"
+        ]
+    },
+    {
+        "image_path": "HAD_change_lane_train3616_frame_0020.png",
+        "time": "dawn&dusk",
+        "weather": "clear",
+        "venue": "HAD",
+        "country": "America",
+        "questions": [
+            "HAD_change_lane_train3616_frame_0020.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "HAD_change_lane_train3616_frame_0020.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['cloudy', 'overcast', 'rainy', 'clear', 'snowy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "clear"
+        ],
+        "id": "1_0_1_104",
+        "prediction": [
+            "Daytime\n",
+            "clear\n"
+        ]
+    },
+    {
+        "image_path": "HAD_merge_train2993_frame_0010.png",
+        "time": "daytime",
+        "weather": "cloudy",
+        "venue": "HAD",
+        "country": "America",
+        "questions": [
+            "HAD_merge_train2993_frame_0010.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Nighttime', 'Daytime']. Note that no explantion is needed.",
+            "HAD_merge_train2993_frame_0010.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['clear', 'snowy', 'rainy', 'cloudy', 'overcast']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Daytime",
+            "cloudy"
+        ],
+        "id": "1_0_1_105",
+        "prediction": [
+            "Daytime\n",
+            "cloudy\n"
+        ]
+    },
+    {
+        "image_path": "HAD_merge_train3002_frame_0510.png",
+        "time": "daytime",
+        "weather": "cloudy",
+        "venue": "HAD",
+        "country": "America",
+        "questions": [
+            "HAD_merge_train3002_frame_0510.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Nighttime', 'Daytime']. Note that no explantion is needed.",
+            "HAD_merge_train3002_frame_0510.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['clear', 'overcast', 'rainy', 'cloudy', 'snowy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Daytime",
+            "cloudy"
+        ],
+        "id": "1_0_1_106",
+        "prediction": [
+            "Daytime\n",
+            "Based on the visual features in the image, the weather condition is **cloudy**.\n\nThe sky is filled with large, dark, and textured clouds, and the sun is partially obscured by them, creating a dramatic and dramatic effect.\n"
+        ]
+    },
+    {
+        "image_path": "HAD_merge_train3102_frame_0430.png",
+        "time": "dawn&dusk",
+        "weather": "clear",
+        "venue": "HAD",
+        "country": "America",
+        "questions": [
+            "HAD_merge_train3102_frame_0430.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Nighttime', 'Daytime']. Note that no explantion is needed.",
+            "HAD_merge_train3102_frame_0430.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['overcast', 'rainy', 'cloudy', 'clear', 'snowy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "clear"
+        ],
+        "id": "1_0_1_107",
+        "prediction": [
+            "Daytime\n",
+            "Based on the visual features in the image, the weather condition is **cloudy**.\n\nThe sky is bright but filled with clouds, and the sun is low on the horizon, creating a strong glare and lens flare. The overall scene is illuminated by this light, which is characteristic of an overcast day.\n"
+        ]
+    },
+    {
+        "image_path": "HAD_merge_train3165_frame_0500.png",
+        "time": "dawn&dusk",
+        "weather": "clear",
+        "venue": "HAD",
+        "country": "America",
+        "questions": [
+            "HAD_merge_train3165_frame_0500.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "HAD_merge_train3165_frame_0500.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['overcast', 'cloudy', 'snowy', 'rainy', 'clear']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Nighttime",
+            "clear"
+        ],
+        "id": "1_0_1_108",
+        "prediction": [
+            "Nighttime\n",
+            "clear\n"
+        ]
+    },
+    {
+        "image_path": "HAD_slow_train2904_frame_0310.png",
+        "time": "daytime",
+        "weather": "cloudy",
+        "venue": "HAD",
+        "country": "America",
+        "questions": [
+            "HAD_slow_train2904_frame_0310.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "HAD_slow_train2904_frame_0310.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['cloudy', 'snowy', 'clear', 'rainy', 'overcast']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Daytime",
+            "cloudy"
+        ],
+        "id": "1_0_1_109",
+        "prediction": [
+            "Daytime\n",
+            "Based on the visual features in the image, the weather condition is **cloudy**.\n\nThe sky is filled with large, dark clouds, and the lighting is diffuse, with no direct sunlight visible.\n"
+        ]
+    },
+    {
+        "image_path": "HAD_slow_train2909_frame_0480.png",
+        "time": "daytime",
+        "weather": "cloudy",
+        "venue": "HAD",
+        "country": "America",
+        "questions": [
+            "HAD_slow_train2909_frame_0480.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "HAD_slow_train2909_frame_0480.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['snowy', 'rainy', 'cloudy', 'clear', 'overcast']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Daytime",
+            "cloudy"
+        ],
+        "id": "1_0_1_110",
+        "prediction": [
+            "Daytime\n",
+            "Based on the visual features in the image, the weather condition is **cloudy**.\n\nThe sky is filled with large, textured clouds that are not bright blue or clear. While there are patches of blue sky visible, the overall scene is dominated by overcast conditions, making \"cloudy\" the most accurate description among the given options.\n"
+        ]
+    },
+    {
+        "image_path": "HAD_slow_train2932_frame_0220.png",
+        "time": "daytime",
+        "weather": "cloudy",
+        "venue": "HAD",
+        "country": "America",
+        "questions": [
+            "HAD_slow_train2932_frame_0220.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Nighttime', 'Daytime']. Note that no explantion is needed.",
+            "HAD_slow_train2932_frame_0220.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['overcast', 'rainy', 'clear', 'cloudy', 'snowy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Daytime",
+            "cloudy"
+        ],
+        "id": "1_0_1_111",
+        "prediction": [
+            "Daytime\n",
+            "Based on the visual features in the image, the weather condition is **cloudy**.\n\n**Reasoning:**\n*   **Sky:** The sky is not clear blue. It is filled with large, white cumulus clouds, indicating significant cloud cover.\n*   **Lighting:** The lighting is diffuse and soft, rather than the harsh, direct sunlight typical of a clear day. The shadows are somewhat elongated and soft, which is consistent with an overcast sky.\n*   **Atmosphere:** The overall visibility is moderate, and the scene lacks the crispness of a clear day.\n\nTherefore, the best fit from the given options is **cloudy**.\n"
+        ]
+    },
+    {
+        "image_path": "HAD_slow_train2991_frame_0260.png",
+        "time": "daytime",
+        "weather": "cloudy",
+        "venue": "HAD",
+        "country": "America",
+        "questions": [
+            "HAD_slow_train2991_frame_0260.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Nighttime', 'Daytime']. Note that no explantion is needed.",
+            "HAD_slow_train2991_frame_0260.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['overcast', 'cloudy', 'rainy', 'snowy', 'clear']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Daytime",
+            "cloudy"
+        ],
+        "id": "1_0_1_112",
+        "prediction": [
+            "Daytime\n",
+            "Based on the visual features in the image, the weather condition is **overcast**.\n\n**Reasoning:**\n*   **Sky:** The sky is filled with dark, heavy clouds that cover most of the sky, with only small patches of blue visible in the upper right corner. This indicates a lack of direct sunlight.\n*   **Lighting:** The lighting is diffuse and soft, with no harsh shadows cast by objects. The ground reflects a muted, grayish-white light rather than the bright white or yellow of direct sunlight.\n*   **Atmosphere:** The overall scene has a gloomy and damp appearance, consistent with heavy cloud cover.\n\nTherefore, the best fit from the given options is **overcast**.\n"
+        ]
+    },
+    {
+        "image_path": "JAAD_video__0294_00060.png",
+        "time": "daytime",
+        "weather": "snowy",
+        "venue": "JAAD",
+        "country": "Germany",
+        "questions": [
+            "JAAD_video__0294_00060.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "JAAD_video__0294_00060.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['overcast', 'rainy', 'cloudy', 'clear', 'snowy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Daytime",
+            "snowy"
+        ],
+        "id": "1_0_1_113",
+        "prediction": [
+            "Daytime\n",
+            "snowy\n"
+        ]
+    },
+    {
+        "image_path": "JAAD_video__0308_00020.png",
+        "time": "daytime",
+        "weather": "snowy",
+        "venue": "JAAD",
+        "country": "Germany",
+        "questions": [
+            "JAAD_video__0308_00020.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "JAAD_video__0308_00020.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['clear', 'cloudy', 'overcast', 'rainy', 'snowy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Daytime",
+            "snowy"
+        ],
+        "id": "1_0_1_114",
+        "prediction": [
+            "Daytime\n",
+            "snowy\n"
+        ]
+    },
+    {
+        "image_path": "JAAD_video__0329_00090.png",
+        "time": "daytime",
+        "weather": "snowy",
+        "venue": "JAAD",
+        "country": "Germany",
+        "questions": [
+            "JAAD_video__0329_00090.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Nighttime', 'Daytime']. Note that no explantion is needed.",
+            "JAAD_video__0329_00090.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['rainy', 'overcast', 'cloudy', 'snowy', 'clear']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Daytime",
+            "snowy"
+        ],
+        "id": "1_0_1_115",
+        "prediction": [
+            "Daytime\n",
+            "snowy\n"
+        ]
+    },
+    {
+        "image_path": "JAAD_video__0334_00160.png",
+        "time": "daytime",
+        "weather": "snowy",
+        "venue": "JAAD",
+        "country": "Germany",
+        "questions": [
+            "JAAD_video__0334_00160.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "JAAD_video__0334_00160.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['overcast', 'cloudy', 'rainy', 'clear', 'snowy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Daytime",
+            "snowy"
+        ],
+        "id": "1_0_1_116",
+        "prediction": [
+            "Daytime\n",
+            "snowy\n"
+        ]
+    },
+    {
+        "image_path": "JAAD_video__0336_00020.png",
+        "time": "daytime",
+        "weather": "clear",
+        "venue": "JAAD",
+        "country": "Germany",
+        "questions": [
+            "JAAD_video__0336_00020.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "JAAD_video__0336_00020.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['overcast', 'cloudy', 'snowy', 'clear', 'rainy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Daytime",
+            "clear"
+        ],
+        "id": "1_0_1_117",
+        "prediction": [
+            "Daytime\n",
+            "snowy\n"
+        ]
+    },
+    {
+        "image_path": "JAAD_video__0336_00100.png",
+        "time": "daytime",
+        "weather": "clear",
+        "venue": "JAAD",
+        "country": "Germany",
+        "questions": [
+            "JAAD_video__0336_00100.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Nighttime', 'Daytime']. Note that no explantion is needed.",
+            "JAAD_video__0336_00100.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['cloudy', 'overcast', 'rainy', 'clear', 'snowy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Daytime",
+            "clear"
+        ],
+        "id": "1_0_1_118",
+        "prediction": [
+            "Daytime\n",
+            "snowy\n"
+        ]
+    },
+    {
+        "image_path": "JAAD_video__0340_00130.png",
+        "time": "daytime",
+        "weather": "cloudy",
+        "venue": "JAAD",
+        "country": "Germany",
+        "questions": [
+            "JAAD_video__0340_00130.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Nighttime', 'Daytime']. Note that no explantion is needed.",
+            "JAAD_video__0340_00130.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['clear', 'snowy', 'cloudy', 'rainy', 'overcast']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Daytime",
+            "cloudy"
+        ],
+        "id": "1_0_1_119",
+        "prediction": [
+            "Daytime\n",
+            "snowy\n"
+        ]
+    },
+    {
+        "image_path": "JAAD_video__0344_00020.png",
+        "time": "daytime",
+        "weather": "clear",
+        "venue": "JAAD",
+        "country": "Germany",
+        "questions": [
+            "JAAD_video__0344_00020.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "JAAD_video__0344_00020.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['overcast', 'cloudy', 'rainy', 'clear', 'snowy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Daytime",
+            "clear"
+        ],
+        "id": "1_0_1_120",
+        "prediction": [
+            "Daytime\n",
+            "snowy\n"
+        ]
+    },
+    {
+        "image_path": "JAAD_video__0345_00000.png",
+        "time": "daytime",
+        "weather": "clear",
+        "venue": "JAAD",
+        "country": "Germany",
+        "questions": [
+            "JAAD_video__0345_00000.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Nighttime', 'Daytime']. Note that no explantion is needed.",
+            "JAAD_video__0345_00000.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['cloudy', 'snowy', 'overcast', 'rainy', 'clear']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Daytime",
+            "clear"
+        ],
+        "id": "1_0_1_121",
+        "prediction": [
+            "Daytime\n",
+            "clear\n"
+        ]
+    },
+    {
+        "image_path": "JAAD_video__0345_00080.png",
+        "time": "daytime",
+        "weather": "clear",
+        "venue": "JAAD",
+        "country": "Germany",
+        "questions": [
+            "JAAD_video__0345_00080.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Nighttime', 'Daytime']. Note that no explantion is needed.",
+            "JAAD_video__0345_00080.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['overcast', 'clear', 'rainy', 'snowy', 'cloudy']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Daytime",
+            "clear"
+        ],
+        "id": "1_0_1_122",
+        "prediction": [
+            "Daytime\n",
+            "snowy\n"
+        ]
+    },
+    {
+        "image_path": "JAAD_video__0346_00010.png",
+        "time": "daytime",
+        "weather": "clear",
+        "venue": "JAAD",
+        "country": "Germany",
+        "questions": [
+            "JAAD_video__0346_00010.png; Based on the visual features in the image, estimate whether it is daytime or nighttime. Choose an answer from the options: ['Daytime', 'Nighttime']. Note that no explantion is needed.",
+            "JAAD_video__0346_00010.png; Based on the visual features in the image, estimate the weather condition. Choose an answer from the following options: ['overcast', 'cloudy', 'rainy', 'snowy', 'clear']. Note that no explantion is needed."
+        ],
+        "reference": [
+            "Daytime",
+            "clear"
+        ],
+        "id": "1_0_1_123",
+        "prediction": [
+            "Nighttime\n",
+            "Based on the visual features in the image, the weather condition is **rainy**.\n\nThis is indicated by the bright, reflective glare on the wet road surface, which is a common effect of rain. Additionally, the presence of snow patches on the ground on the right side of the street further supports the conclusion that it is snowing.\n"
+        ]
+    }
+]

@@ -1,0 +1,67 @@
+[
+    {
+        "country": "Bangladesh",
+        "image_path": "Weather_Condition_img_001.png",
+        "questions": [
+            "Weather_Condition_img_001.png; Is the weather sunny or rainy? Just answer \"Sunny\" or \"Rainy\" to answer this. Do not add any extra word, symbols or explanation."
+        ],
+        "reference": [
+            "Sunny"
+        ],
+        "prediction": [
+            "Sunny\n"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Weather_Condition_img_002.png",
+        "questions": [
+            "Weather_Condition_img_002.png; Is the weather sunny or rainy? Just answer \"Sunny\" or \"Rainy\" to answer this. Do not add any extra word, symbols or explanation."
+        ],
+        "reference": [
+            "Rainy"
+        ],
+        "prediction": [
+            "Rainy\n"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Weather_Condition_img_003.png",
+        "questions": [
+            "Weather_Condition_img_003.png; Is the weather sunny or rainy? Just answer \"Sunny\" or \"Rainy\" to answer this. Do not add any extra word, symbols or explanation."
+        ],
+        "reference": [
+            "Sunny"
+        ],
+        "prediction": [
+            "Sunny\n"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Weather_Condition_img_004.png",
+        "questions": [
+            "Weather_Condition_img_004.png; Is the weather sunny or rainy? Just answer \"Sunny\" or \"Rainy\" to answer this. Do not add any extra word, symbols or explanation."
+        ],
+        "reference": [
+            "Sunny"
+        ],
+        "prediction": [
+            "Sunny\n"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Weather_Condition_img_005.png",
+        "questions": [
+            "Weather_Condition_img_005.png; Is the weather sunny or rainy? Just answer \"Sunny\" or \"Rainy\" to answer this. Do not add any extra word, symbols or explanation."
+        ],
+        "reference": [
+            "Sunny"
+        ],
+        "prediction": [
+            "Sunny\n"
+        ]
+    }
+]

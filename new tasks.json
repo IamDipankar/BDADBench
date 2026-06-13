@@ -1,0 +1,33 @@
+{
+    "Developing_Country_Conditions": {
+        "Dynamic_Agent_Understanding": [
+            "Intention_Of_Surrounding_Vehicles",
+            "Situation_Understanding"
+        ],
+        "Environmental_And_Road_Surface_Condition": [
+            "Road_Surface_Condition",
+            "Weather_Condition"
+        ],
+        "Infrastructure_Recognition": [
+            "Advertisements",
+            "Railings",
+            "Roadway_Markings",
+            "Speed_Breakers",
+            "Traffic_Signals",
+            "Traffic_Signs"
+        ],
+        "Obstacle_Detection_And_Classification": [
+            "Obstacle_Detection",
+            "Path_Planning"
+        ],
+        "Road_Geometry_And_Physical_Characteristics": [
+            "Pavement_Type",
+            "Roadway_Elevation",
+            "Roadway_Turnings",
+            "Roadway_Type"
+        ],
+        "Surrounding_Context_And_Risk_Assessment": [
+            "Buildup_Condition"
+        ]
+    }
+}

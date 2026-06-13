@@ -1,0 +1,93 @@
+[
+    {
+        "image_path": "Roadway_Elevation_img_001.png",
+        "country": "Bangladesh",
+        "questions": [
+            "Roadway_Elevation_img_001.png; "
+        ],
+        "reference": [
+            ""
+        ],
+        "prediction": [
+            "The image is indeed from Bangladesh. The road sign with the number \"60\" indicates a speed limit of 60 kilometers per hour. The buildings and the overall urban landscape are characteristic of cities in Bangladesh."
+        ]
+    },
+    {
+        "image_path": "Roadway_Elevation_img_002.png",
+        "country": "Bangladesh",
+        "questions": [
+            "Roadway_Elevation_img_002.png; "
+        ],
+        "reference": [
+            ""
+        ],
+        "prediction": [
+            "The image appears to be taken in Bangladesh. The presence of the Bengali script on the road sign and the architectural style of the buildings, along with the type of vehicles (motorcycles and rickshaws), are indicative of Bangladesh. The billboard in the background also features a modern cityscape, which is common in urban areas of Bangladesh."
+        ]
+    },
+    {
+        "image_path": "Roadway_Elevation_img_003.png",
+        "country": "Bangladesh",
+        "questions": [
+            "Roadway_Elevation_img_003.png; "
+        ],
+        "reference": [
+            ""
+        ],
+        "prediction": [
+            "The image is indeed from Bangladesh. The architecture, vehicles, and signage are characteristic of the country. The buildings, street layout, and the presence of a toll booth are typical features of urban areas in Bangladesh."
+        ]
+    },
+    {
+        "image_path": "Roadway_Elevation_img_004.png",
+        "country": "Bangladesh",
+        "questions": [
+            "Roadway_Elevation_img_004.png; "
+        ],
+        "reference": [
+            ""
+        ],
+        "prediction": [
+            "The image depicts a rural road surrounded by lush greenery, indicating a tropical or subtropical environment. The dense foliage and the type of vegetation suggest that this could be a scene from Bangladesh, known for its rich biodiversity and tropical climate. The text \"VILLAGE AMBIENCE\" at the bottom of the image further supports the rural setting."
+        ]
+    },
+    {
+        "image_path": "Roadway_Elevation_img_005.png",
+        "country": "Bangladesh",
+        "questions": [
+            "Roadway_Elevation_img_005.png; "
+        ],
+        "reference": [
+            ""
+        ],
+        "prediction": [
+            "The image depicts a rural road in Bangladesh. The road is lined with trees and vegetation, and there are small water bodies on either side. The landscape is typical of rural Bangladesh, with open fields and agricultural plots. The presence of electric poles and wires also indicates modern infrastructure in the area."
+        ]
+    },
+    {
+        "image_path": "Roadway_Elevation_img_006.png",
+        "country": "Bangladesh",
+        "questions": [
+            "Roadway_Elevation_img_006.png; "
+        ],
+        "reference": [
+            ""
+        ],
+        "prediction": [
+            "The image is indeed from Bangladesh. The landscape features typical of the country, including the flat terrain, water bodies, and green fields. The road and the surrounding environment are characteristic of rural Bangladesh."
+        ]
+    },
+    {
+        "image_path": "Roadway_Elevation_img_007.png",
+        "country": "Bangladesh",
+        "questions": [
+            "Roadway_Elevation_img_007.png; "
+        ],
+        "reference": [
+            ""
+        ],
+        "prediction": [
+            "The image shows a rural road with a building on the left side that appears to be a mosque, as indicated by the sign \"Masjid\" (Mosque) in Bengali. The architecture and surroundings suggest a typical rural setting in Bangladesh. The road is unpaved and flanked by trees and vegetation."
+        ]
+    }
+]

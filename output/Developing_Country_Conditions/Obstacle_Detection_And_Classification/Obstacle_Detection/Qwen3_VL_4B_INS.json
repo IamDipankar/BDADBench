@@ -1,0 +1,89 @@
+[
+    {
+        "country": "Bangladesh",
+        "image_path": "Obstacle_Detection_img_001.png",
+        "questions": [
+            "Obstacle_Detection_img_001.png; Is there any obstacle forward? Just answer \"Yes\" or \"No\" to answer this. Do not add any extra word, symbols or explanation.",
+            "Obstacle_Detection_img_001.png; Is the obstruction a 'movable vehicle' / 'parked vehicle' / 'non-vehicle hardly movable' / 'non-vehicle easily movable' / 'fixed object' / 'human' / 'animal'? Select the best answer and do not add any extra words, symbols or explanations."
+        ],
+        "reference": [
+            "Yes",
+            "movable vehicle"
+        ],
+        "prediction": [
+            "No",
+            "non-vehicle hardly movable"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Obstacle_Detection_img_002.png",
+        "questions": [
+            "Obstacle_Detection_img_002.png; Is there any obstacle forward? Just answer \"Yes\" or \"No\" to answer this. Do not add any extra word, symbols or explanation.",
+            "Obstacle_Detection_img_002.png; Is the obstruction a 'movable vehicle' / 'parked vehicle' / 'non-vehicle hardly movable' / 'non-vehicle easily movable' / 'fixed object' / 'human' / 'animal'? Select the best answer and do not add any extra words, symbols or explanations."
+        ],
+        "reference": [
+            "Yes",
+            "human"
+        ],
+        "prediction": [
+            "No",
+            "human"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Obstacle_Detection_img_003.png",
+        "questions": [
+            "Obstacle_Detection_img_003.png; Is there any obstacle forward? Just answer \"Yes\" or \"No\" to answer this. Do not add any extra word, symbols or explanation."
+        ],
+        "reference": [
+            "No"
+        ],
+        "prediction": [
+            "No"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Obstacle_Detection_img_004.png",
+        "questions": [
+            "Obstacle_Detection_img_004.png; Is there any obstacle forward? Just answer \"Yes\" or \"No\" to answer this. Do not add any extra word, symbols or explanation.",
+            "Obstacle_Detection_img_004.png; Is the obstruction a 'movable vehicle' / 'parked vehicle' / 'non-vehicle hardly movable' / 'non-vehicle easily movable' / 'fixed object' / 'human' / 'animal'? Select the best answer and do not add any extra words, symbols or explanations."
+        ],
+        "reference": [
+            "Yes",
+            "animal"
+        ],
+        "prediction": [
+            "No",
+            "animal"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Obstacle_Detection_img_005.png",
+        "questions": [
+            "Obstacle_Detection_img_005.png; Is there any obstacle forward? Just answer \"Yes\" or \"No\" to answer this. Do not add any extra word, symbols or explanation."
+        ],
+        "reference": [
+            "No"
+        ],
+        "prediction": [
+            "No"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Obstacle_Detection_img_006.png",
+        "questions": [
+            "Obstacle_Detection_img_006.png; Is there any obstacle forward? Just answer \"Yes\" or \"No\" to answer this. Do not add any extra word, symbols or explanation."
+        ],
+        "reference": [
+            "No"
+        ],
+        "prediction": [
+            "No"
+        ]
+    }
+]

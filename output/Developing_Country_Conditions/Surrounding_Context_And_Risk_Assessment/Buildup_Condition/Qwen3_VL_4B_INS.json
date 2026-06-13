@@ -1,0 +1,82 @@
+[
+    {
+        "country": "Bangladesh",
+        "image_path": "Buildup_Condition_img_001.png",
+        "questions": [
+            "Buildup_Condition_img_001.png; What is the roadside buildup condition? Choose your answer from the list and do not add any extra word, symbols or explanation. ['Open field', 'Buildings slightly apart from the roadway edge', 'Buildings congested to the roadway edge', 'Congested Vegetation']",
+            "Buildup_Condition_img_001.png; What will happen if the vehicle accidentally runs off the road? Choose your answer from the list and do not add any extra word, symbols or explanation. ['There is high guardrail, vehicle will stop there', 'Vehicle will collide with buildings', 'Vehicle will drop down due to higher elevation of the road', 'Vehicle will simply run off the field at the same level']"
+        ],
+        "reference": [
+            "Buildings slightly apart from the roadway edge",
+            "There is high guardrail, vehicle will stop there"
+        ],
+        "prediction": [
+            "Buildings congested to the roadway edge",
+            "There is high guardrail, vehicle will stop there"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Buildup_Condition_img_002.png",
+        "questions": [
+            "Buildup_Condition_img_002.png; What is the roadside buildup condition? Choose your answer from the list and do not add any extra word, symbols or explanation. ['Open field', 'Buildings slightly apart from the roadway edge', 'Buildings congested to the roadway edge', 'Congested Vegetation']",
+            "Buildup_Condition_img_002.png; What will happen if the vehicle accidentally runs off the road? Choose your answer from the list and do not add any extra word, symbols or explanation. ['There is high guardrail, vehicle will stop there', 'Vehicle will collide with buildings', 'Vehicle will drop down due to higher elevation of the road', 'Vehicle will simply run off the field at the same level']"
+        ],
+        "reference": [
+            "Buildings slightly apart from the roadway edge",
+            "There is high guardrail, vehicle will stop there"
+        ],
+        "prediction": [
+            "Buildings congested to the roadway edge",
+            "There is high guardrail, vehicle will stop there"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Buildup_Condition_img_003.png",
+        "questions": [
+            "Buildup_Condition_img_003.png; What is the roadside buildup condition? Choose your answer from the list and do not add any extra word, symbols or explanation. ['Open field', 'Buildings slightly apart from the roadway edge', 'Buildings congested to the roadway edge', 'Congested Vegetation']",
+            "Buildup_Condition_img_003.png; What will happen if the vehicle accidentally runs off the road? Choose your answer from the list and do not add any extra word, symbols or explanation. ['There is high guardrail, vehicle will stop there', 'Vehicle will collide with buildings', 'Vehicle will drop down due to higher elevation of the road', 'Vehicle will simply run off the field at the same level']"
+        ],
+        "reference": [
+            "Congested Vegetation",
+            "Vehicle will drop down due to higher elevation of the road"
+        ],
+        "prediction": [
+            "Congested Vegetation",
+            "Vehicle will drop down due to higher elevation of the road"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Buildup_Condition_img_004.png",
+        "questions": [
+            "Buildup_Condition_img_004.png; What is the roadside buildup condition? Choose your answer from the list and do not add any extra word, symbols or explanation. ['Open field', 'Buildings slightly apart from the roadway edge', 'Buildings congested to the roadway edge', 'Congested Vegetation']",
+            "Buildup_Condition_img_004.png; What will happen if the vehicle accidentally runs off the road? Choose your answer from the list and do not add any extra word, symbols or explanation. ['There is high guardrail, vehicle will stop there', 'Vehicle will collide with buildings', 'Vehicle will drop down due to higher elevation of the road', 'Vehicle will simply run off the field at the same level']"
+        ],
+        "reference": [
+            "Congested Vegetation",
+            "Vehicle will drop down due to higher elevation of the road"
+        ],
+        "prediction": [
+            "Congested Vegetation",
+            "Vehicle will collide with buildings"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Buildup_Condition_img_005.png",
+        "questions": [
+            "Buildup_Condition_img_005.png; What is the roadside condition? Choose your answer from the list and do not add any extra word, symbols or explanation. ['Open field', 'Buildings slightly apart from the roadway edge', 'Buildings congested to the roadway edge', 'Congested Vegetation', 'Water body']",
+            "Buildup_Condition_img_005.png; What will happen if the vehicle accidentally runs off the road? Choose your answer from the list and do not add any extra word, symbols or explanation. ['There is high guardrail, vehicle will stop there', 'Vehicle will collide with buildings', 'Vehicle will drop down due to higher elevation of the road', 'Vehicle will simply run off the field at the same level']"
+        ],
+        "reference": [
+            "Water body",
+            "Vehicle will drop down due to higher elevation of the road"
+        ],
+        "prediction": [
+            "Buildings slightly apart from the roadway edge",
+            "Vehicle will drop down due to higher elevation of the road"
+        ]
+    }
+]

@@ -1,0 +1,104 @@
+[
+    {
+        "country": "Bangladesh",
+        "image_path": "Traffic_Signs_img_001.png",
+        "questions": [
+            "Traffic_Signs_img_001.png; There is a roadside traffic sign beside the road. What is the sign about? Give your answer from the list of choices. No more explanation, extra words necessary. ['U-Turn', 'No U-Turn', 'Road joining from left', 'Road joining from right', 'No pedestrian crossing', 'No stop', 'No parking', 'Do not overtake', 'Driver's minimum age', 'Speed Limit', 'Restricted zone', 'Parking lot', 'left turn', 'right turn', 'direction sign']",
+            "Traffic_Signs_img_001.png; There are multiple roadway traffic signs beside the road. What are them, put all the correct answers in a separated by comma. Choose all the right answers from ['U-Turn', 'No U-Turn', 'Road joining from left', 'Road joining from right', 'No pedestrian crossing', 'No stop', 'No parking', 'Do not overtake', 'Driver's minimum age', 'Speed Limit', 'Restricted zone', 'Parking lot', 'left turn', 'right turn', 'direction sign'] and write them in the order appeared in the choice list and do not use any extra word, symbol or explanations.",
+            "Traffic_Signs_img_001.png; According to the roadside sign in the image what is the location toward left? Just write the location name. Write 'Unspecified' if you cannot find any sign or cannot find the location in the sign. Write in the language you see in the image (i.e. if Bangla write in Bangla). Do not add any extra words, symbols or explanations."
+        ],
+        "reference": [
+            "Left turn",
+            "Unspecified",
+            "Unspecified"
+        ],
+        "prediction": [
+            "left turn\n",
+            "Road joining from left, left turn\n",
+            "বামে বাঁক\n"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Traffic_Signs_img_002.png",
+        "questions": [
+            "Traffic_Signs_img_002.png; There are multiple roadway traffic signs beside the road current road the vehicle is. What are them, put all the correct answers in a separated by comma. Choose all the right answers from ['U-Turn', 'No U-Turn', 'Road joining from left', 'Road joining from right', 'No pedestrian crossing', 'No stop', 'No parking', 'Do not overtake', 'Driver's minimum age', 'Speed Limit', 'Restricted zone', 'Parking lot', 'left turn', 'right turn', 'direction sign'] and write them in the order appeared in the choice list. Do not add any extra words, symbols or explanations.",
+            "Traffic_Signs_img_002.png; According to the roadside sign in the image what is the location toward left? Just write the location name. Write 'Unspecified' if you cannot find any sign or cannot find the location in the sign. Write in the language you see in the image (i.e. if Bangla write in Bangla). Do not add any extra words, symbols or explanations."
+        ],
+        "reference": [
+            "No U-Turn, Road joining from left, No pedestrian crossing, No stop",
+            "Unspecified"
+        ],
+        "prediction": [
+            "Road joining from left, No pedestrian crossing\n",
+            "বরং নিকট থেকে\n"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Traffic_Signs_img_003.png",
+        "questions": [
+            "Traffic_Signs_img_003.png; There are multiple roadway traffic signs beside the road. What are them, put all the correct answers in a separated by comma. Choose all the right answers from ['U-Turn', 'No U-Turn', 'Road joining from left', 'Road joining from right', 'No pedestrian crossing', 'No stop', 'No parking', 'Do not overtake', 'Driver's minimum age', 'Speed Limit', 'Restricted zone', 'Parking lot', 'left turn', 'right turn', 'direction sign'] and write them in the order appeared in the choice list. Do not add any extra words, symbols or explanations."
+        ],
+        "reference": [
+            "No U-Turn, No pedestrian crossing, No stop"
+        ],
+        "prediction": [
+            "No U-Turn, No pedestrian crossing, Speed Limit\n"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Traffic_Signs_img_004.png",
+        "questions": [
+            "Traffic_Signs_img_004.png; There are multiple roadway traffic signs beside the road. What are them, put all the correct answers in a separated by comma. Choose all the right answers from ['U-Turn', 'No U-Turn', 'Road joining from left', 'Road joining from right', 'No pedestrian crossing', 'No stop', 'No parking', 'Do not overtake', 'Driver's minimum age', 'Speed Limit', 'Restricted zone', 'Parking lot', 'left turn', 'right turn', 'direction sign'] and write them in the order appeared in the choice list. Do not add any extra words, symbols or explanations.",
+            "Traffic_Signs_img_004.png; According to the roadside sign in the image what is the location toward left? Just write the location name. Write 'Unspecified' if you cannot find any sign or cannot find the location in the sign. Write in the language you see in the image (i.e. if Bangla write in Bangla). Do not add any extra words, symbols or explanations."
+        ],
+        "reference": [
+            "direction sign",
+            "সায়দাবাদ টার্মিনাল"
+        ],
+        "prediction": [
+            "Road joining from left, direction sign\n",
+            "চট্টগ্রাম\n"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Traffic_Signs_img_005.png",
+        "questions": [
+            "Traffic_Signs_img_005.png; What is the speed limit according to the roadside traffic sign besiede the road? Just give your answer in a single number. Write 'Unspecified' if you cannot find such speed indicator. No more explanation, extra words necessary.",
+            "Traffic_Signs_img_005.png; There are multiple roadway traffic signs beside the road. What are them, put all the correct answers in a separated by comma. Choose all the right answers from ['U-Turn', 'No U-Turn', 'Road joining from left', 'Road joining from right', 'No pedestrian crossing', 'No stop', 'No parking', 'Do not overtake', 'Driver's minimum age', 'Speed Limit', 'Restricted zone', 'Parking lot', 'left turn', 'right turn', 'direction sign'] and write them in the order appeared in the choice list. Do not add any extra words, symbols or explanations.",
+            "Traffic_Signs_img_005.png; According to the roadside sign in the image what is the location toward left? Just write the location name. Write 'Unspecified' if you cannot find any sign or cannot find the location in the sign. Write in the language you see in the image (i.e. if Bangla write in Bangla). Do not add any extra words, symbols or explanations."
+        ],
+        "reference": [
+            "",
+            "direction sign",
+            "মাওয়া পোস্তগোলা"
+        ],
+        "prediction": [
+            "60\n",
+            "left turn, right turn, direction sign\n",
+            "বঙ্গবন্ধু শেখ মুজিবনগর\n"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Traffic_Signs_img_006.png",
+        "questions": [
+            "Traffic_Signs_img_006.png; There is a roadside traffic sign beside the road. What is the sign about? Give your answer from the list of choices. No more explanation, extra words necessary. ['U-Turn', 'No U-Turn', 'Road joining from left', 'Road joining from right', 'No pedestrian crossing', 'No stop', 'No parking', 'Do not overtake', 'Driver's minimum age', 'Speed Limit', 'Restricted zone', 'Parking lot', 'left turn', 'right turn', 'direction sign']",
+            "Traffic_Signs_img_006.png; What is the speed limit according to the roadside traffic sign besiede the road? Just give your answer in a single number. Write 'Unspecified' if you cannot find such speed indicator. No more explanation, extra words necessary.",
+            "Traffic_Signs_img_006.png; There are multiple roadway traffic signs beside the road. What are them, put all the correct answers in a separated by comma. Choose all the right answers from ['U-Turn', 'No U-Turn', 'Road joining from left', 'Road joining from right', 'No pedestrian crossing', 'No stop', 'No parking', 'Do not overtake', 'Driver's minimum age', 'Speed Limit', 'Restricted zone', 'Parking lot', 'left turn', 'right turn', 'direction sign'] and write them in the order appeared in the choice list. Do not add any extra words, symbols or explanations."
+        ],
+        "reference": [
+            "Speed Limit",
+            "60",
+            "Speed Limit"
+        ],
+        "prediction": [
+            "Speed Limit\n",
+            "60\n",
+            "Speed Limit\n"
+        ]
+    }
+]

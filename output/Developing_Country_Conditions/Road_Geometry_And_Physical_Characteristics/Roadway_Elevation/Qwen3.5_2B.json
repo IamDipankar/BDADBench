@@ -1,0 +1,93 @@
+[
+    {
+        "country": "Bangladesh",
+        "image_path": "Roadway_Elevation_img_001.png",
+        "questions": [
+            "Roadway_Elevation_img_001.png; Is the current roadway at ground level, elevated, or a bridge? Choose your answer from the list and do not add any extra word, symbol and explanation. ['Elevated', 'At ground level']"
+        ],
+        "reference": [
+            "Elevated"
+        ],
+        "prediction": [
+            "Elevated\n"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Roadway_Elevation_img_002.png",
+        "questions": [
+            "Roadway_Elevation_img_002.png; Is the current roadway at ground level, elevated, or a bridge? Choose your answer from the list and do not add any extra word, symbol and explanation. ['Elevated', 'At ground level']"
+        ],
+        "reference": [
+            "Elevated"
+        ],
+        "prediction": [
+            "Elevated\n"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Roadway_Elevation_img_003.png",
+        "questions": [
+            "Roadway_Elevation_img_003.png; Is the current roadway at ground level, elevated, or a bridge? Choose your answer from the list and do not add any extra word, symbol and explanation. ['Elevated', 'At ground level']"
+        ],
+        "reference": [
+            "At ground level"
+        ],
+        "prediction": [
+            "Elevated\n"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Roadway_Elevation_img_004.png",
+        "questions": [
+            "Roadway_Elevation_img_004.png; Is the current roadway at ground level, elevated, or a bridge? Choose your answer from the list and do not add any extra word, symbol and explanation. ['Elevated', 'At ground level']"
+        ],
+        "reference": [
+            "At ground level"
+        ],
+        "prediction": [
+            "At ground level\n"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Roadway_Elevation_img_005.png",
+        "questions": [
+            "Roadway_Elevation_img_005.png; Is the current roadway at ground level, elevated, or a bridge? Choose your answer from the list and do not add any extra word, symbol and explanation. ['Elevated', 'At ground level']"
+        ],
+        "reference": [
+            "At ground level"
+        ],
+        "prediction": [
+            "At ground level\n"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Roadway_Elevation_img_006.png",
+        "questions": [
+            "Roadway_Elevation_img_006.png; Is the current roadway at ground level, elevated, or a bridge? Choose your answer from the list and do not add any extra word, symbol and explanation. ['Elevated', 'At ground level']"
+        ],
+        "reference": [
+            "At ground level"
+        ],
+        "prediction": [
+            "At ground level\n"
+        ]
+    },
+    {
+        "country": "Bangladesh",
+        "image_path": "Roadway_Elevation_img_007.png",
+        "questions": [
+            "Roadway_Elevation_img_007.png; Is the current roadway at ground level, elevated, or a bridge? Choose your answer from the list and do not add any extra word, symbol and explanation. ['Elevated', 'At ground level']"
+        ],
+        "reference": [
+            "At ground level"
+        ],
+        "prediction": [
+            "At ground level\n"
+        ]
+    }
+]
