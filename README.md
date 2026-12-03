@@ -1,4 +1,4 @@
-# BDADBench
+# BDADBench: Performance Evaluation of Multimodal Large Language Models for Autonomous Driving in Non-Lane-Based Mixed Traffic Under Adverse Roadway Conditions
 
 **BDADBench** is the first Visual Question Answering (VQA) benchmark for evaluating Multimodal Large Language Models (MLLMs) on autonomous driving tasks in Bangladeshi road conditions — characterized by non-lane-based, mixed-traffic environments and adverse roadway challenges.
 
