@@ -1,8 +1,18 @@
 # BDADBench: Performance Evaluation of Multimodal Large Language Models for Autonomous Driving in Non-Lane-Based Mixed Traffic Under Adverse Roadway Conditions
 
+[![Paper](https://img.shields.io/badge/Paper-ResearchGate-00CCBB?logo=researchgate&logoColor=white)](https://www.researchgate.net/publication/418772749_PERFORMANCE_EVALUATION_OF_MULTIMODAL_LARGE_LANGUAGE_MODELS_FOR_AUTONOMOUS_DRIVING_IN_NON-LANE-BASED_MIXED_TRAFFIC_UNDER_ADVERSE_ROADWAY_CONDITIONS)
+[![Dataset](https://img.shields.io/badge/Dataset-Hugging%20Face-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/datasets/dipankarmitra01/BDADBench/tree/main)
+
 **BDADBench** is the first Visual Question Answering (VQA) benchmark for evaluating Multimodal Large Language Models (MLLMs) on autonomous driving tasks in Bangladeshi road conditions — characterized by non-lane-based, mixed-traffic environments and adverse roadway challenges.
 
 This benchmark extends and adapts [VLADBench](https://github.com/vlad-bench/vlad-bench) for the unique driving context of Bangladesh.
+
+---
+
+## Resources
+
+- **Conference Paper:** [Read on ResearchGate](https://www.researchgate.net/publication/418772749_PERFORMANCE_EVALUATION_OF_MULTIMODAL_LARGE_LANGUAGE_MODELS_FOR_AUTONOMOUS_DRIVING_IN_NON-LANE-BASED_MIXED_TRAFFIC_UNDER_ADVERSE_ROADWAY_CONDITIONS)
+- **Benchmark Dataset:** [Explore on Hugging Face (`dipankarmitra01/BDADBench`)](https://huggingface.co/datasets/dipankarmitra01/BDADBench/tree/main)
 
 ---
 
@@ -43,7 +53,7 @@ Standard autonomous driving benchmarks assume structured, lane-disciplined traff
 | Qwen2.5-VL-2B-Instruct | — |
 | Qwen2.5-VL-4B-Instruct | — |
 
-> Exact figures are reported in the thesis and `all_results_metric.xlsx`.
+> Exact figures are reported in the [conference paper](https://www.researchgate.net/publication/418772749_PERFORMANCE_EVALUATION_OF_MULTIMODAL_LARGE_LANGUAGE_MODELS_FOR_AUTONOMOUS_DRIVING_IN_NON-LANE-BASED_MIXED_TRAFFIC_UNDER_ADVERSE_ROADWAY_CONDITIONS) and `all_results_metric.xlsx`.
 
 ### Key Findings
 
@@ -52,6 +62,7 @@ Standard autonomous driving benchmarks assume structured, lane-disciplined traff
 - **Critical failure** on Bengali-script traffic sign recognition (best: 28.57%)
 - All models struggle with unstructured mixed-traffic scene reasoning
 
+---
 
 ## Acknowledgements
 
